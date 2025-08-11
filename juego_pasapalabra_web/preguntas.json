@@ -1,0 +1,5456 @@
+{
+  "A": [
+    {
+      "pregunta": "A: liquido vital que cubre la mayor parte de la Tierra",
+      "respuesta": "agua"
+    },
+    {
+      "pregunta": "A: sentimiento intenso de afecto entre personas",
+      "respuesta": "amor"
+    },
+    {
+      "pregunta": "A: mezcla de gases que respiramos",
+      "respuesta": "aire"
+    },
+    {
+      "pregunta": "A: planta con tronco y ramas",
+      "respuesta": "arbol"
+    },
+    {
+      "pregunta": "A: vehiculo que transporta pasajeros por el aire",
+      "respuesta": "avion"
+    },
+    {
+      "pregunta": "contiene la a: liquido graso usado para cocinar",
+      "respuesta": "aceite"
+    },
+    {
+      "pregunta": "A: fruto cremoso y verde usado en guacamole",
+      "respuesta": "aguacate"
+    },
+    {
+      "pregunta": "A: persona dedicada a crear obras de arte",
+      "respuesta": "artista"
+    },
+    {
+      "pregunta": "A: particula mas pequena que constituye la materia",
+      "respuesta": "atomo"
+    },
+    {
+      "pregunta": "A: emocion de felicidad o gozo",
+      "respuesta": "alegria"
+    },
+    {
+      "pregunta": "A: joya circular que se lleva en un dedo",
+      "respuesta": "anillo"
+    },
+    {
+      "pregunta": "A: dispositivo que avisa de peligro o intrusos",
+      "respuesta": "alarma"
+    },
+    {
+      "pregunta": "A: persona con la que se tiene confianza y afecto",
+      "respuesta": "amigo"
+    },
+    {
+      "pregunta": "A: bola de carne usada en guisos y salsas",
+      "respuesta": "albondiga"
+    },
+    {
+      "pregunta": "A: pescado pequeno y salado que se usa en pizzas",
+      "respuesta": "anchoa"
+    },
+    {
+      "pregunta": "contiene la a: pez alargado que parece una serpiente",
+      "respuesta": "anguila"
+    },
+    {
+      "pregunta": "A: calle amplia y generalmente arbolada",
+      "respuesta": "avenida"
+    },
+    {
+      "pregunta": "A: elemento para recibir o transmitir señales",
+      "respuesta": "antena"
+    },
+    {
+      "pregunta": "A: profesional que diseña edificios",
+      "respuesta": "arquitecto"
+    },
+    {
+      "pregunta": "A: color primario asociado al sol",
+      "respuesta": "amarillo"
+    },
+    {
+      "pregunta": "A: tarea o conjunto de acciones realizadas",
+      "respuesta": "actividad"
+    },
+    {
+      "pregunta": "A: nombre de familia que sigue al nombre propio",
+      "respuesta": "apellido"
+    },
+    {
+      "pregunta": "A: actividad dedicada al cultivo de la tierra",
+      "respuesta": "agricultura"
+    },
+    {
+      "pregunta": "A: relato breve de un hecho curioso o gracioso",
+      "respuesta": "anecdota"
+    },
+    {
+      "pregunta": "A: incremento en cantidad, precio o tamanio",
+      "respuesta": "aumento"
+    },
+    {
+      "pregunta": "A: que es verdadero o genuino",
+      "respuesta": "autentico"
+    },
+    {
+      "pregunta": "A: que pertenece a tiempos pasados",
+      "respuesta": "antiguo"
+    },
+    {
+      "pregunta": "A: gesto de afecto en que dos personas se abrazan",
+      "respuesta": "abrazo"
+    },
+    {
+      "pregunta": "A: vehiculo de transporte publico por carretera",
+      "respuesta": "autobus"
+    },
+    {
+      "pregunta": "A: vehiculo de motor con ruedas para pasajeros",
+      "respuesta": "automovil"
+    },
+    {
+      "pregunta": "A: profesional que ejerce el derecho y da asesorias legales",
+      "respuesta": "abogado"
+    },
+    {
+      "pregunta": "A: persona que practica deportes de manera competitiva",
+      "respuesta": "atleta"
+    },
+    {
+      "pregunta": "A: accion de arriesgar dinero o algo en un resultado incierto",
+      "respuesta": "apuesta"
+    },
+    {
+      "pregunta": "A: acercar o estimar algo a un valor cercano",
+      "respuesta": "aproximar"
+    },
+    {
+      "pregunta": "A: estructura curvada que une dos puntos",
+      "respuesta": "arco"
+    },
+    {
+      "pregunta": "A: combinacion agradable de sonidos o elementos",
+      "respuesta": "armonia"
+    },
+    {
+      "pregunta": "A: espacio limitado o superficie de una region",
+      "respuesta": "area"
+    },
+    {
+      "pregunta": "A: metodo de cocinar carne muy popular en la region",
+      "respuesta": "asado"
+    },
+    {
+      "pregunta": "A: lugar para sentarse",
+      "respuesta": "asiento"
+    },
+    {
+      "pregunta": "A: estado de sorpresa o maravilla",
+      "respuesta": "asombro"
+    },
+    {
+      "pregunta": "A: analgesico comun para dolores leves",
+      "respuesta": "aspirina"
+    },
+    {
+      "pregunta": "A: manera de comportarse ante distintas situaciones",
+      "respuesta": "actitud"
+    },
+    {
+      "pregunta": "A: pared de roca vertical junto al mar o un valle",
+      "respuesta": "acantilado"
+    },
+    {
+      "pregunta": "A: sigla que representa el material genetico",
+      "respuesta": "adn"
+    },
+    {
+      "pregunta": "A: oficina donde se controlan bienes que entran o salen de un pais",
+      "respuesta": "aduana"
+    },
+    {
+      "pregunta": "A: persona que trabaja en el campo cultivando plantas",
+      "respuesta": "agricultor"
+    },
+    {
+      "pregunta": "A: persona que interpreta personajes en teatro o cine",
+      "respuesta": "actor"
+    },
+    {
+      "pregunta": "A: oficina o empresa que presta servicios especializados",
+      "respuesta": "agencia"
+    },
+    {
+      "pregunta": "A: cuaderno o herramienta para organizar tareas y citas",
+      "respuesta": "agenda"
+    },
+    {
+      "pregunta": "A: planta aromatica usada como condimento en cocina",
+      "respuesta": "albahaca"
+    }
+  ],
+  "B": [
+    {
+      "pregunta": "B: embarcacion que navega por rios o mares",
+      "respuesta": "barco"
+    },
+    {
+      "pregunta": "B: entidad donde se guardan y prestan dinero",
+      "respuesta": "banco"
+    },
+    {
+      "pregunta": "B: conjunto de calles que forman una zona de una ciudad",
+      "respuesta": "barrio"
+    },
+    {
+      "pregunta": "B: vehiculo de dos ruedas accionado a pedal",
+      "respuesta": "bicicleta"
+    },
+    {
+      "pregunta": "B: apertura en la cara que sirve para hablar y comer",
+      "respuesta": "boca"
+    },
+    {
+      "pregunta": "B: vegetal verde con forma de arbolitos, sano",
+      "respuesta": "brocoli"
+    },
+    {
+      "pregunta": "B: liquido que se toma, como agua o jugo",
+      "respuesta": "bebida"
+    },
+    {
+      "pregunta": "B: recipiente de vidrio o plastico para liquidos",
+      "respuesta": "botella"
+    },
+    {
+      "pregunta": "B: dispositivo que expulsa o impulsa liquidos o un explosivo",
+      "respuesta": "bomba"
+    },
+    {
+      "pregunta": "B: esfera inflable usada en muchos deportes",
+      "respuesta": "balon"
+    },
+    {
+      "pregunta": "B: fruta alargada y dulce, tambien llamada platano",
+      "respuesta": "banano"
+    },
+    {
+      "pregunta": "B: movimiento ritmico del cuerpo acompañado de musica",
+      "respuesta": "baile"
+    },
+    {
+      "pregunta": "B: danza clasica con tecnicas especificas",
+      "respuesta": "ballet"
+    },
+    {
+      "pregunta": "B: recipiente flexible para llevar objetos",
+      "respuesta": "bolsa"
+    },
+    {
+      "pregunta": "B: conjunto de musicos que tocan juntos",
+      "respuesta": "banda"
+    },
+    {
+      "pregunta": "B: establecimiento donde se sirven bebidas y comidas",
+      "respuesta": "bar"
+    },
+    {
+      "pregunta": "B: calzado alto que cubre el tobillo",
+      "respuesta": "botas"
+    },
+    {
+      "pregunta": "B: comentario o accion para hacer reir a alguien",
+      "respuesta": "broma"
+    },
+    {
+      "pregunta": "B: desechos que se tiran",
+      "respuesta": "basura"
+    },
+    {
+      "pregunta": "B: ceremonia religiosa de incorporacion a una comunidad",
+      "respuesta": "bautizo"
+    },
+    {
+      "pregunta": "B: lugar donde se prestan libros",
+      "respuesta": "biblioteca"
+    },
+    {
+      "pregunta": "B: accesorio para llevar dinero y tarjetas",
+      "respuesta": "billetera"
+    },
+    {
+      "pregunta": "B: que dura poco o es conciso",
+      "respuesta": "breve"
+    },
+    {
+      "pregunta": "B: adjetivo que describe algo agradable a la vista",
+      "respuesta": "bonita"
+    },
+    {
+      "pregunta": "contiene la b: criptomoneda y sistema de pago digital",
+      "respuesta": "bitcoin"
+    },
+    {
+      "pregunta": "B: gran extension cubierta de arboles",
+      "respuesta": "bosque"
+    },
+    {
+      "pregunta": "B: actividad de nadar bajo el agua con equipo",
+      "respuesta": "buceo"
+    },
+    {
+      "pregunta": "B: ave nocturna con ojos grandes",
+      "respuesta": "buho"
+    },
+    {
+      "pregunta": "B: gesto de afecto con los labios",
+      "respuesta": "besos"
+    },
+    {
+      "pregunta": "B: ayuda economica para estudios",
+      "respuesta": "beca"
+    },
+    {
+      "pregunta": "B: papel de dinero o ticket para transporte",
+      "respuesta": "billete"
+    },
+    {
+      "pregunta": "B: porcion solida de material o conjunto de elementos",
+      "respuesta": "bloque"
+    },
+    {
+      "pregunta": "B: cualidad de lo que refleja luz",
+      "respuesta": "brillo"
+    },
+    {
+      "pregunta": "B: cualidad o conjunto de rasgos agradables",
+      "respuesta": "belleza"
+    },
+    {
+      "pregunta": "B: cierre decorativo o prendedor",
+      "respuesta": "broche"
+    },
+    {
+      "pregunta": "B: porcion de comida pequeña para un bocado",
+      "respuesta": "bocadillo"
+    },
+    {
+      "pregunta": "B: persona que apaga incendios",
+      "respuesta": "bombero"
+    },
+    {
+      "pregunta": "B: tela que representa a un pais o grupo",
+      "respuesta": "bandera"
+    },
+    {
+      "pregunta": "B: deporte en el que se encesta una pelota",
+      "respuesta": "basquetbol"
+    },
+    {
+      "pregunta": "B: persona especializada en preparar cafe",
+      "respuesta": "barista"
+    },
+    {
+      "pregunta": "B: instrumento de fuelle asociado al tango",
+      "respuesta": "bandoneon"
+    },
+    {
+      "pregunta": "B: asado o parrillada, o aparato para cocinar al aire libre",
+      "respuesta": "barbacoa"
+    },
+    {
+      "pregunta": "B: prenda para el cuello que abriga",
+      "respuesta": "bufanda"
+    },
+    {
+      "pregunta": "B: pastel o galleta esponjosa",
+      "respuesta": "bizcocho"
+    },
+    {
+      "pregunta": "B: piezas para abotonar ropa",
+      "respuesta": "botones"
+    },
+    {
+      "pregunta": "B: padre o madre del abuelo o abuela",
+      "respuesta": "bisabuelo"
+    },
+    {
+      "pregunta": "contiene la b: ano con un dia extra en febrero",
+      "respuesta": "bisiesto"
+    },
+    {
+      "pregunta": "B: color que resulta de la mezcla de todos los colores de luz",
+      "respuesta": "blanco"
+    },
+    {
+      "pregunta": "B: caja donde se depositan cartas",
+      "respuesta": "buzon"
+    },
+    {
+      "pregunta": "B: instrumento de percusion grande usado en musica",
+      "respuesta": "bombo"
+    }
+  ],
+  "C": [
+    {
+      "pregunta": "C: lugar donde vive una familia",
+      "respuesta": "casa"
+    },
+    {
+      "pregunta": "C: vehiculo particular de cuatro ruedas",
+      "respuesta": "coche"
+    },
+    {
+      "pregunta": "C: conjunto de alimentos que se comen",
+      "respuesta": "comida"
+    },
+    {
+      "pregunta": "C: area urbana con muchos habitantes y servicios",
+      "respuesta": "ciudad"
+    },
+    {
+      "pregunta": "C: lugar para ver peliculas",
+      "respuesta": "cine"
+    },
+    {
+      "pregunta": "C: area rural dedicada a la agricultura o la naturaleza",
+      "respuesta": "campo"
+    },
+    {
+      "pregunta": "C: sensacion de temperatura alta",
+      "respuesta": "calor"
+    },
+    {
+      "pregunta": "C: espacio que vemos sobre nosotros durante el dia",
+      "respuesta": "cielo"
+    },
+    {
+      "pregunta": "C: telefono movil",
+      "respuesta": "celular"
+    },
+    {
+      "pregunta": "C: bebida estimulante y social muy consumida",
+      "respuesta": "cafe"
+    },
+    {
+      "pregunta": "C: conjunto de costumbres, artes y conocimientos de un pueblo",
+      "respuesta": "cultura"
+    },
+    {
+      "pregunta": "C: composicion musical con letra",
+      "respuesta": "cancion"
+    },
+    {
+      "pregunta": "C: persona que interpreta canciones con la voz",
+      "respuesta": "cantante"
+    },
+    {
+      "pregunta": "C: ciudad principal de un pais o region",
+      "respuesta": "capital"
+    },
+    {
+      "pregunta": "C: prenda de vestir para la parte superior del cuerpo",
+      "respuesta": "camisa"
+    },
+    {
+      "pregunta": "C: mensaje escrito que se envia a otra persona",
+      "respuesta": "carta"
+    },
+    {
+      "pregunta": "C: alimento integral que se consume en desayuno",
+      "respuesta": "cereal"
+    },
+    {
+      "pregunta": "C: canasta o recipiente tejido para llevar objetos",
+      "respuesta": "cesta"
+    },
+    {
+      "pregunta": "C: accesorio que sujeta la ropa en la cintura",
+      "respuesta": "cinturon"
+    },
+    {
+      "pregunta": "C: centro educativo para ninos y adolescentes",
+      "respuesta": "colegio"
+    },
+    {
+      "pregunta": "C: lugar de la casa donde se preparan alimentos",
+      "respuesta": "cocina"
+    },
+    {
+      "pregunta": "C: trofeo o vaso con pie para beber",
+      "respuesta": "copa"
+    },
+    {
+      "pregunta": "C: fragancia o tambien vecindario",
+      "respuesta": "colonia"
+    },
+    {
+      "pregunta": "C: organo que bombea sangre o simbolo del amor",
+      "respuesta": "corazon"
+    },
+    {
+      "pregunta": "C: registro de operaciones o suma a pagar",
+      "respuesta": "cuenta"
+    },
+    {
+      "pregunta": "C: conjunto de organos que forman un ser vivo",
+      "respuesta": "cuerpo"
+    },
+    {
+      "pregunta": "C: estudio universitario o competicion de velocidad",
+      "respuesta": "carrera"
+    },
+    {
+      "pregunta": "C: parte central de una ciudad o lugar",
+      "respuesta": "centro"
+    },
+    {
+      "pregunta": "C: accion de sustituir algo por otra cosa o variacion economica",
+      "respuesta": "cambio"
+    },
+    {
+      "pregunta": "C: asociacion de personas con intereses comunes",
+      "respuesta": "club"
+    },
+    {
+      "pregunta": "C: persona que caza animales",
+      "respuesta": "cazador"
+    },
+    {
+      "pregunta": "C: planta suculenta adaptada a climas aridos",
+      "respuesta": "cactus"
+    },
+    {
+      "pregunta": "C: instrumento metalico que suena al golpear",
+      "respuesta": "campana"
+    },
+    {
+      "pregunta": "C: lider de un equipo o barco",
+      "respuesta": "capitan"
+    },
+    {
+      "pregunta": "C: via publica en una ciudad",
+      "respuesta": "calle"
+    },
+    {
+      "pregunta": "C: grado de excelencia de algo",
+      "respuesta": "calidad"
+    },
+    {
+      "pregunta": "C: proteccion o extension sobre otra cosa",
+      "respuesta": "cobertura"
+    },
+    {
+      "pregunta": "C: elevacion de terreno menor que una montana",
+      "respuesta": "colina"
+    },
+    {
+      "pregunta": "contiene la c: actividad de compra y venta de bienes",
+      "respuesta": "comercio"
+    },
+    {
+      "pregunta": "C: dispositivo electronico para procesar datos",
+      "respuesta": "computador"
+    },
+    {
+      "pregunta": "C: presentacion musical en vivo",
+      "respuesta": "concierto"
+    },
+    {
+      "pregunta": "C: accion de consumir bienes o energia",
+      "respuesta": "consumo"
+    },
+    {
+      "pregunta": "C: acuerdo legal entre partes",
+      "respuesta": "contrato"
+    },
+    {
+      "pregunta": "C: enlace entre dos cosas o comunicacion",
+      "respuesta": "conexion"
+    },
+    {
+      "pregunta": "C: acto de crear algo nuevo",
+      "respuesta": "creacion"
+    },
+    {
+      "pregunta": "C: proceso de educar y cuidar a los hijos o animales",
+      "respuesta": "crianza"
+    },
+    {
+      "pregunta": "C: viaje turistico en barco",
+      "respuesta": "crucero"
+    },
+    {
+      "pregunta": "C: interseccion de calles o mezcla de razas",
+      "respuesta": "cruce"
+    },
+    {
+      "pregunta": "contiene la c: pasatiempo de palabras cruzadas",
+      "respuesta": "crucigrama"
+    },
+    {
+      "pregunta": "contiene la c: trabajo conjunto entre varias personas",
+      "respuesta": "colaboracion"
+    }
+  ],
+  "D": [
+    {
+      "pregunta": "D: periodo de 24 horas o tiempo entre amanecer y atardecer",
+      "respuesta": "dia"
+    },
+    {
+      "pregunta": "D: extremidad de la mano",
+      "respuesta": "dedo"
+    },
+    {
+      "pregunta": "D: medio de intercambio para comprar bienes y servicios",
+      "respuesta": "dinero"
+    },
+    {
+      "pregunta": "D: sabor azucarado o golosina",
+      "respuesta": "dulce"
+    },
+    {
+      "pregunta": "D: profesional de la salud",
+      "respuesta": "doctor"
+    },
+    {
+      "pregunta": "D: movimiento corporal ritmico y artistico",
+      "respuesta": "danza"
+    },
+    {
+      "pregunta": "D: aeronave pilotada de forma remota",
+      "respuesta": "dron"
+    },
+    {
+      "pregunta": "D: actividad fisica competitiva o recreativa",
+      "respuesta": "deporte"
+    },
+    {
+      "pregunta": "D: representacion grafica hecha a mano",
+      "respuesta": "dibujo"
+    },
+    {
+      "pregunta": "D: libro que define palabras y explica su significado",
+      "respuesta": "diccionario"
+    },
+    {
+      "pregunta": "D: ser supremo en muchas religiones",
+      "respuesta": "dios"
+    },
+    {
+      "pregunta": "D: cuando alguien pierde en una competencia o batalla",
+      "respuesta": "derrota"
+    },
+    {
+      "pregunta": "D: anhelo o voluntad de obtener algo",
+      "respuesta": "deseo"
+    },
+    {
+      "pregunta": "D: separacion entre dos puntos",
+      "respuesta": "distancia"
+    },
+    {
+      "pregunta": "D: publicacion periodica o anotaciones personales diarias",
+      "respuesta": "diario"
+    },
+    {
+      "pregunta": "D: papel oficial que contiene informacion",
+      "respuesta": "documento"
+    },
+    {
+      "pregunta": "D: persona que dirige una organizacion o una pelicula",
+      "respuesta": "director"
+    },
+    {
+      "pregunta": "D: piedra preciosa extremadamente dura",
+      "respuesta": "diamante"
+    },
+    {
+      "pregunta": "D: cantidad recomendada de un medicamento",
+      "respuesta": "dosis"
+    },
+    {
+      "pregunta": "D: genero teatral o televisivo serio",
+      "respuesta": "drama"
+    },
+    {
+      "pregunta": "D: area de conocimiento o nombre de sitio web",
+      "respuesta": "dominio"
+    },
+    {
+      "pregunta": "D: hacer una copia igual de algo",
+      "respuesta": "duplicar"
+    },
+    {
+      "pregunta": "D: dispositivo para banarse con agua por la cabeza",
+      "respuesta": "ducha"
+    },
+    {
+      "pregunta": "D: fruta tambien llamada melocoton en otros paises",
+      "respuesta": "durazno"
+    },
+    {
+      "pregunta": "D: que tiene larga duracion",
+      "respuesta": "duradero"
+    },
+    {
+      "pregunta": "D: enfrentamiento o sentimiento de pena por una perdida",
+      "respuesta": "duelo"
+    },
+    {
+      "pregunta": "D: persona que crea software o proyectos",
+      "respuesta": "desarrollador"
+    },
+    {
+      "pregunta": "D: obligacion o tarea que corresponde hacer",
+      "respuesta": "deber"
+    },
+    {
+      "pregunta": "D: primera comida del dia",
+      "respuesta": "desayuno"
+    },
+    {
+      "pregunta": "D: discusion organizada sobre un tema",
+      "respuesta": "debate"
+    },
+    {
+      "pregunta": "D: aparato o instrumento con una funcion",
+      "respuesta": "dispositivo"
+    },
+    {
+      "pregunta": "D: linea que atraviesa un circulo pasando por el centro",
+      "respuesta": "diametro"
+    },
+    {
+      "pregunta": "D: conjunto de doce unidades",
+      "respuesta": "docena"
+    },
+    {
+      "pregunta": "D: relativo a la parte posterior de algo",
+      "respuesta": "dorsal"
+    },
+    {
+      "pregunta": "D: que implica movimiento o cambios",
+      "respuesta": "dinamica"
+    },
+    {
+      "pregunta": "D: aparato que dispensa liquidos o productos",
+      "respuesta": "dispensador"
+    },
+    {
+      "pregunta": "D: pelicula o programa que presenta hechos reales",
+      "respuesta": "documental"
+    },
+    {
+      "pregunta": "D: conjunto de leyes o lo que es justo",
+      "respuesta": "derecho"
+    },
+    {
+      "pregunta": "D: habitacion para dormir",
+      "respuesta": "dormitorio"
+    },
+    {
+      "pregunta": "D: primera aparicion publica de alguien en su actividad",
+      "respuesta": "debut"
+    },
+    {
+      "pregunta": "D: habilidad para realizar tareas con precision",
+      "respuesta": "destreza"
+    },
+    {
+      "pregunta": "D: prenda para proteger la ropa al cocinar",
+      "respuesta": "delantal"
+    },
+    {
+      "pregunta": "D: rebaja en el precio de un producto",
+      "respuesta": "descuento"
+    },
+    {
+      "pregunta": "D: lugar adonde se viaja o suceso futuro",
+      "respuesta": "destino"
+    },
+    {
+      "pregunta": "D: proceso creativo para concebir un objeto o proyecto",
+      "respuesta": "diseno"
+    },
+    {
+      "pregunta": "D: obligacion de pagar una cantidad de dinero",
+      "respuesta": "deuda"
+    },
+    {
+      "pregunta": "D: estructura en la boca usada para masticar",
+      "respuesta": "diente"
+    },
+    {
+      "pregunta": "D: actividad de enseñar en instituciones educativas",
+      "respuesta": "docencia"
+    },
+    {
+      "pregunta": "D: identificacion de una enfermedad o problema",
+      "respuesta": "diagnostico"
+    },
+    {
+      "pregunta": "D: criatura mitologica con forma de reptil volador",
+      "respuesta": "dragon"
+    }
+  ],
+  "E": [
+    {
+      "pregunta": "E: lugar donde se imparte educacion formal",
+      "respuesta": "escuela"
+    },
+    {
+      "pregunta": "E: obra que compila conocimientos sobre muchos temas",
+      "respuesta": "enciclopedia"
+    },
+    {
+      "pregunta": "E: capacidad para realizar trabajo o movimiento",
+      "respuesta": "energia"
+    },
+    {
+      "pregunta": "E: area ilimitada donde existen los astros o el vacio",
+      "respuesta": "espacio"
+    },
+    {
+      "pregunta": "E: cuerpo celeste que brilla en el cielo nocturno",
+      "respuesta": "estrella"
+    },
+    {
+      "pregunta": "E: recinto donde se realizan eventos deportivos",
+      "respuesta": "estadio"
+    },
+    {
+      "pregunta": "E: sistema de produccion y consumo de bienes y servicios",
+      "respuesta": "economia"
+    },
+    {
+      "pregunta": "E: superficie que refleja la imagen",
+      "respuesta": "espejo"
+    },
+    {
+      "pregunta": "E: sentimiento de confianza en que algo deseado ocurrira",
+      "respuesta": "esperanza"
+    },
+    {
+      "pregunta": "E: prueba para evaluar conocimientos",
+      "respuesta": "examen"
+    },
+    {
+      "pregunta": "E: conjunto de personas o elementos que trabajan juntos",
+      "respuesta": "equipo"
+    },
+    {
+      "pregunta": "E: estado de estabilidad entre fuerzas opuestas",
+      "respuesta": "equilibrio"
+    },
+    {
+      "pregunta": "E: profesional de la salud que cuida pacientes",
+      "respuesta": "enfermero"
+    },
+    {
+      "pregunta": "E: arma blanca larga y afilada",
+      "respuesta": "espada"
+    },
+    {
+      "pregunta": "E: masa rellena y cocida muy popular en la region",
+      "respuesta": "empanada"
+    },
+    {
+      "pregunta": "E: actividad fisica para mantener la salud",
+      "respuesta": "ejercicio"
+    },
+    {
+      "pregunta": "E: acceso o billete para ingresar a un evento",
+      "respuesta": "entrada"
+    },
+    {
+      "pregunta": "E: conversacion para obtener informacion de alguien",
+      "respuesta": "entrevista"
+    },
+    {
+      "pregunta": "E: transmision de sonidos o señales por radio o tv",
+      "respuesta": "emision"
+    },
+    {
+      "pregunta": "E: lugar donde se aprende o se realizan grabaciones",
+      "respuesta": "estudio"
+    },
+    {
+      "pregunta": "E: prueba o indicio que demuestra algo",
+      "respuesta": "evidencia"
+    },
+    {
+      "pregunta": "E: proceso de cambio y adaptacion en las especies",
+      "respuesta": "evolucion"
+    },
+    {
+      "pregunta": "E: organizacion que produce bienes o servicios",
+      "respuesta": "empresa"
+    },
+    {
+      "pregunta": "E: sistema formado por seres vivos y su entorno",
+      "respuesta": "ecosistema"
+    },
+    {
+      "pregunta": "contiene la e: conexion entre dos elementos o pagina web",
+      "respuesta": "enlace"
+    },
+    {
+      "pregunta": "E: plato que mezcla vegetales y otros ingredientes",
+      "respuesta": "ensalada"
+    },
+    {
+      "pregunta": "E: misterio o problema dificil de resolver",
+      "respuesta": "enigma"
+    },
+    {
+      "pregunta": "E: obra artistica hecha en tres dimensiones",
+      "respuesta": "escultura"
+    },
+    {
+      "pregunta": "E: punto de partida o llegada, o temporada del ano",
+      "respuesta": "estacion"
+    },
+    {
+      "pregunta": "E: sello postal que se pega en cartas",
+      "respuesta": "estampilla"
+    },
+    {
+      "pregunta": "E: caja para guardar objetos como instrumentos o joyas",
+      "respuesta": "estuche"
+    },
+    {
+      "pregunta": "E: conjunto de principios morales",
+      "respuesta": "etica"
+    },
+    {
+      "pregunta": "E: etiqueta o marca que identifica algo",
+      "respuesta": "etiqueta"
+    },
+    {
+      "pregunta": "E: empresa que publica libros o revistas",
+      "respuesta": "editorial"
+    },
+    {
+      "pregunta": "E: persona experta en planificar acciones para lograr objetivos",
+      "respuesta": "estratega"
+    },
+    {
+      "pregunta": "E: lugar para aparcar vehiculos",
+      "respuesta": "estacionamiento"
+    },
+    {
+      "pregunta": "E: aparato para calentar ambientes",
+      "respuesta": "estufa"
+    },
+    {
+      "pregunta": "E: aumento en la longitud o duracion",
+      "respuesta": "extension"
+    },
+    {
+      "pregunta": "contiene la e: actividad para divertir o entretener",
+      "respuesta": "entretenimiento"
+    },
+    {
+      "pregunta": "E: logro o resultado exitoso",
+      "respuesta": "exito"
+    },
+    {
+      "pregunta": "E: situacion de vivir fuera del propio pais por razones politicas u otras",
+      "respuesta": "exilio"
+    },
+    {
+      "pregunta": "E: prueba controlada para investigar una hipotesis",
+      "respuesta": "experimento"
+    },
+    {
+      "pregunta": "E: envio de bienes a otro pais para vender",
+      "respuesta": "exportacion"
+    },
+    {
+      "pregunta": "E: conjunto de documentos que registran informacion",
+      "respuesta": "expediente"
+    },
+    {
+      "pregunta": "E: interjeccion para expresar sorpresa o emocion",
+      "respuesta": "exclamacion"
+    },
+    {
+      "pregunta": "E: caso que ilustra una regla o idea",
+      "respuesta": "ejemplo"
+    },
+    {
+      "pregunta": "E: relacion de igualdad o similaridad entre cosas",
+      "respuesta": "equivalencia"
+    },
+    {
+      "pregunta": "E: uso de energia o voluntad para conseguir algo",
+      "respuesta": "esfuerzo"
+    },
+    {
+      "pregunta": "E: que destaca por sus caracteristicas singulares",
+      "respuesta": "especial"
+    },
+    {
+      "pregunta": "E: disciplina que estudia la adaptacion de objetos al uso humano",
+      "respuesta": "ergonomia"
+    }
+  ],
+  "F": [
+    {
+      "pregunta": "Contiene la letra F: Elemento de la cultura argentina.",
+      "respuesta": "fargentino"
+    },
+    {
+      "pregunta": "Empieza con la letra F: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "fhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra F: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "fciencia"
+    },
+    {
+      "pregunta": "Contiene la letra F: Fenómeno cultural o artístico global.",
+      "respuesta": "fglobal"
+    },
+    {
+      "pregunta": "Contiene la letra F: Plato o ingrediente típico.",
+      "respuesta": "fcomida"
+    },
+    {
+      "pregunta": "Termina con la letra F: Fenómeno cultural o artístico global.",
+      "respuesta": "fglobal"
+    },
+    {
+      "pregunta": "Contiene la letra F: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "fglobal"
+    },
+    {
+      "pregunta": "Termina con la letra F: Concepto ampliamente conocido relacionado con F.",
+      "respuesta": "fejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra F: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "fglobal"
+    },
+    {
+      "pregunta": "Contiene la letra F: Evento o personaje histórico.",
+      "respuesta": "fhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra F: Evento o personaje histórico.",
+      "respuesta": "fhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra F: Término o disciplina deportiva.",
+      "respuesta": "fdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra F: Fenómeno cultural o artístico global.",
+      "respuesta": "fglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra F: Lugar geográfico o accidente natural.",
+      "respuesta": "flugar"
+    },
+    {
+      "pregunta": "Termina con la letra F: Evento o personaje histórico.",
+      "respuesta": "fhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra F: Término o disciplina deportiva.",
+      "respuesta": "fdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra F: Lugar geográfico o accidente natural.",
+      "respuesta": "flugar"
+    },
+    {
+      "pregunta": "Termina con la letra F: Concepto ampliamente conocido relacionado con F.",
+      "respuesta": "fejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra F: Término científico.",
+      "respuesta": "fciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra F: Elemento de la cultura chilena.",
+      "respuesta": "fchileno"
+    },
+    {
+      "pregunta": "Termina con la letra F: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "farte"
+    },
+    {
+      "pregunta": "Empieza con la letra F: Término científico.",
+      "respuesta": "fciencia"
+    },
+    {
+      "pregunta": "Contiene la letra F: Evento o personaje histórico.",
+      "respuesta": "fhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra F: Plato o ingrediente típico.",
+      "respuesta": "fcomida"
+    },
+    {
+      "pregunta": "Termina con la letra F: Elemento de la cultura argentina.",
+      "respuesta": "fargentino"
+    },
+    {
+      "pregunta": "Contiene la letra F: Término científico.",
+      "respuesta": "fciencia"
+    },
+    {
+      "pregunta": "Contiene la letra F: Término o disciplina deportiva.",
+      "respuesta": "fdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra F: Término científico.",
+      "respuesta": "fciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra F: Elemento de la cultura argentina, pero de manera compleja o poco común.",
+      "respuesta": "fargentino"
+    },
+    {
+      "pregunta": "Empieza con la letra F: Corriente o elemento artístico.",
+      "respuesta": "farte"
+    },
+    {
+      "pregunta": "Contiene la letra F: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "fglobal"
+    },
+    {
+      "pregunta": "Termina con la letra F: Elemento de la cultura argentina.",
+      "respuesta": "fargentino"
+    },
+    {
+      "pregunta": "Contiene la letra F: Término científico.",
+      "respuesta": "fciencia"
+    },
+    {
+      "pregunta": "Contiene la letra F: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "fcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra F: Concepto ampliamente conocido relacionado con F.",
+      "respuesta": "fejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra F: Corriente o elemento artístico.",
+      "respuesta": "farte"
+    },
+    {
+      "pregunta": "Contiene la letra F: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "fdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra F: Obra o autor literario.",
+      "respuesta": "flibro"
+    },
+    {
+      "pregunta": "Empieza con la letra F: Obra o autor literario.",
+      "respuesta": "flibro"
+    },
+    {
+      "pregunta": "Empieza con la letra F: Corriente o elemento artístico.",
+      "respuesta": "farte"
+    },
+    {
+      "pregunta": "Contiene la letra F: Fenómeno cultural o artístico global.",
+      "respuesta": "fglobal"
+    },
+    {
+      "pregunta": "Contiene la letra F: Elemento de la cultura argentina, pero de manera compleja o poco común.",
+      "respuesta": "fargentino"
+    },
+    {
+      "pregunta": "Termina con la letra F: Corriente o elemento artístico.",
+      "respuesta": "farte"
+    },
+    {
+      "pregunta": "Termina con la letra F: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "fdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra F: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "fciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra F: Término o disciplina deportiva.",
+      "respuesta": "fdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra F: Elemento de la cultura chilena.",
+      "respuesta": "fchileno"
+    },
+    {
+      "pregunta": "Empieza con la letra F: Concepto ampliamente conocido relacionado con F.",
+      "respuesta": "fejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra F: Término científico.",
+      "respuesta": "fciencia"
+    },
+    {
+      "pregunta": "Termina con la letra F: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "fglobal"
+    }
+  ],
+  "G": [
+    {
+      "pregunta": "Empieza con la letra G: Corriente o elemento artístico.",
+      "respuesta": "garte"
+    },
+    {
+      "pregunta": "Termina con la letra G: Plato o ingrediente típico.",
+      "respuesta": "gcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra G: Obra o autor literario.",
+      "respuesta": "glibro"
+    },
+    {
+      "pregunta": "Contiene la letra G: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "gdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra G: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "garte"
+    },
+    {
+      "pregunta": "Termina con la letra G: Obra o autor literario.",
+      "respuesta": "glibro"
+    },
+    {
+      "pregunta": "Termina con la letra G: Corriente o elemento artístico.",
+      "respuesta": "garte"
+    },
+    {
+      "pregunta": "Contiene la letra G: Evento o personaje histórico.",
+      "respuesta": "ghistoria"
+    },
+    {
+      "pregunta": "Termina con la letra G: Concepto ampliamente conocido relacionado con G.",
+      "respuesta": "gejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra G: Fenómeno cultural o artístico global.",
+      "respuesta": "gglobal"
+    },
+    {
+      "pregunta": "Contiene la letra G: Evento o personaje histórico.",
+      "respuesta": "ghistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra G: Término o disciplina deportiva.",
+      "respuesta": "gdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra G: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "glugar"
+    },
+    {
+      "pregunta": "Contiene la letra G: Término o disciplina deportiva.",
+      "respuesta": "gdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra G: Obra o autor literario.",
+      "respuesta": "glibro"
+    },
+    {
+      "pregunta": "Termina con la letra G: Concepto ampliamente conocido relacionado con G.",
+      "respuesta": "gejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra G: Fenómeno cultural o artístico global.",
+      "respuesta": "gglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra G: Término científico.",
+      "respuesta": "gciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra G: Plato o ingrediente típico.",
+      "respuesta": "gcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra G: Elemento de la cultura chilena.",
+      "respuesta": "gchileno"
+    },
+    {
+      "pregunta": "Termina con la letra G: Fenómeno cultural o artístico global.",
+      "respuesta": "gglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra G: Plato o ingrediente típico.",
+      "respuesta": "gcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra G: Corriente o elemento artístico.",
+      "respuesta": "garte"
+    },
+    {
+      "pregunta": "Contiene la letra G: Término científico.",
+      "respuesta": "gciencia"
+    },
+    {
+      "pregunta": "Contiene la letra G: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "glugar"
+    },
+    {
+      "pregunta": "Termina con la letra G: Concepto ampliamente conocido relacionado con G.",
+      "respuesta": "gejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra G: Fenómeno cultural o artístico global.",
+      "respuesta": "gglobal"
+    },
+    {
+      "pregunta": "Termina con la letra G: Término científico.",
+      "respuesta": "gciencia"
+    },
+    {
+      "pregunta": "Contiene la letra G: Evento o personaje histórico.",
+      "respuesta": "ghistoria"
+    },
+    {
+      "pregunta": "Termina con la letra G: Término o disciplina deportiva.",
+      "respuesta": "gdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra G: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "gciencia"
+    },
+    {
+      "pregunta": "Termina con la letra G: Término o disciplina deportiva.",
+      "respuesta": "gdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra G: Concepto ampliamente conocido relacionado con G.",
+      "respuesta": "gejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra G: Evento o personaje histórico.",
+      "respuesta": "ghistoria"
+    },
+    {
+      "pregunta": "Termina con la letra G: Fenómeno cultural o artístico global.",
+      "respuesta": "gglobal"
+    },
+    {
+      "pregunta": "Termina con la letra G: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "gdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra G: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "gglobal"
+    },
+    {
+      "pregunta": "Contiene la letra G: Corriente o elemento artístico.",
+      "respuesta": "garte"
+    },
+    {
+      "pregunta": "Contiene la letra G: Evento o personaje histórico.",
+      "respuesta": "ghistoria"
+    },
+    {
+      "pregunta": "Termina con la letra G: Lugar geográfico o accidente natural.",
+      "respuesta": "glugar"
+    },
+    {
+      "pregunta": "Empieza con la letra G: Elemento de la cultura chilena, pero de manera compleja o poco común.",
+      "respuesta": "gchileno"
+    },
+    {
+      "pregunta": "Termina con la letra G: Fenómeno cultural o artístico global.",
+      "respuesta": "gglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra G: Término científico.",
+      "respuesta": "gciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra G: Elemento de la cultura chilena.",
+      "respuesta": "gchileno"
+    },
+    {
+      "pregunta": "Empieza con la letra G: Término científico.",
+      "respuesta": "gciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra G: Elemento de la cultura argentina.",
+      "respuesta": "gargentino"
+    },
+    {
+      "pregunta": "Contiene la letra G: Corriente o elemento artístico.",
+      "respuesta": "garte"
+    },
+    {
+      "pregunta": "Termina con la letra G: Evento o personaje histórico.",
+      "respuesta": "ghistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra G: Lugar geográfico o accidente natural.",
+      "respuesta": "glugar"
+    },
+    {
+      "pregunta": "Contiene la letra G: Obra o autor literario.",
+      "respuesta": "glibro"
+    }
+  ],
+  "H": [
+    {
+      "pregunta": "Contiene la letra H: Plato o ingrediente típico.",
+      "respuesta": "hcomida"
+    },
+    {
+      "pregunta": "Termina con la letra H: Elemento de la cultura argentina.",
+      "respuesta": "hargentino"
+    },
+    {
+      "pregunta": "Contiene la letra H: Lugar geográfico o accidente natural.",
+      "respuesta": "hlugar"
+    },
+    {
+      "pregunta": "Termina con la letra H: Elemento de la cultura argentina.",
+      "respuesta": "hargentino"
+    },
+    {
+      "pregunta": "Termina con la letra H: Término o disciplina deportiva.",
+      "respuesta": "hdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra H: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "hciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra H: Fenómeno cultural o artístico global.",
+      "respuesta": "hglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra H: Término o disciplina deportiva.",
+      "respuesta": "hdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra H: Término o disciplina deportiva.",
+      "respuesta": "hdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra H: Evento o personaje histórico.",
+      "respuesta": "hhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra H: Lugar geográfico o accidente natural.",
+      "respuesta": "hlugar"
+    },
+    {
+      "pregunta": "Termina con la letra H: Elemento de la cultura argentina.",
+      "respuesta": "hargentino"
+    },
+    {
+      "pregunta": "Contiene la letra H: Obra o autor literario.",
+      "respuesta": "hlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra H: Plato o ingrediente típico.",
+      "respuesta": "hcomida"
+    },
+    {
+      "pregunta": "Contiene la letra H: Fenómeno cultural o artístico global.",
+      "respuesta": "hglobal"
+    },
+    {
+      "pregunta": "Contiene la letra H: Fenómeno cultural o artístico global.",
+      "respuesta": "hglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra H: Evento o personaje histórico.",
+      "respuesta": "hhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra H: Fenómeno cultural o artístico global.",
+      "respuesta": "hglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra H: Elemento de la cultura argentina, pero de manera compleja o poco común.",
+      "respuesta": "hargentino"
+    },
+    {
+      "pregunta": "Empieza con la letra H: Evento o personaje histórico.",
+      "respuesta": "hhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra H: Corriente o elemento artístico.",
+      "respuesta": "harte"
+    },
+    {
+      "pregunta": "Termina con la letra H: Elemento de la cultura chilena.",
+      "respuesta": "hchileno"
+    },
+    {
+      "pregunta": "Contiene la letra H: Término o disciplina deportiva.",
+      "respuesta": "hdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra H: Término científico.",
+      "respuesta": "hciencia"
+    },
+    {
+      "pregunta": "Contiene la letra H: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "hcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra H: Término o disciplina deportiva.",
+      "respuesta": "hdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra H: Plato o ingrediente típico.",
+      "respuesta": "hcomida"
+    },
+    {
+      "pregunta": "Contiene la letra H: Elemento de la cultura chilena, pero de manera compleja o poco común.",
+      "respuesta": "hchileno"
+    },
+    {
+      "pregunta": "Empieza con la letra H: Obra o autor literario.",
+      "respuesta": "hlibro"
+    },
+    {
+      "pregunta": "Termina con la letra H: Obra o autor literario.",
+      "respuesta": "hlibro"
+    },
+    {
+      "pregunta": "Termina con la letra H: Obra o autor literario.",
+      "respuesta": "hlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra H: Evento o personaje histórico.",
+      "respuesta": "hhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra H: Lugar geográfico o accidente natural.",
+      "respuesta": "hlugar"
+    },
+    {
+      "pregunta": "Termina con la letra H: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "hlibro"
+    },
+    {
+      "pregunta": "Contiene la letra H: Fenómeno cultural o artístico global.",
+      "respuesta": "hglobal"
+    },
+    {
+      "pregunta": "Contiene la letra H: Elemento de la cultura chilena, pero de manera compleja o poco común.",
+      "respuesta": "hchileno"
+    },
+    {
+      "pregunta": "Contiene la letra H: Corriente o elemento artístico.",
+      "respuesta": "harte"
+    },
+    {
+      "pregunta": "Contiene la letra H: Fenómeno cultural o artístico global.",
+      "respuesta": "hglobal"
+    },
+    {
+      "pregunta": "Termina con la letra H: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "hhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra H: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "hcomida"
+    },
+    {
+      "pregunta": "Contiene la letra H: Elemento de la cultura argentina.",
+      "respuesta": "hargentino"
+    },
+    {
+      "pregunta": "Empieza con la letra H: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "hlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra H: Fenómeno cultural o artístico global.",
+      "respuesta": "hglobal"
+    },
+    {
+      "pregunta": "Termina con la letra H: Término o disciplina deportiva.",
+      "respuesta": "hdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra H: Término científico.",
+      "respuesta": "hciencia"
+    },
+    {
+      "pregunta": "Termina con la letra H: Fenómeno cultural o artístico global.",
+      "respuesta": "hglobal"
+    },
+    {
+      "pregunta": "Contiene la letra H: Obra o autor literario.",
+      "respuesta": "hlibro"
+    },
+    {
+      "pregunta": "Contiene la letra H: Término científico.",
+      "respuesta": "hciencia"
+    },
+    {
+      "pregunta": "Contiene la letra H: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "hcomida"
+    },
+    {
+      "pregunta": "Termina con la letra H: Concepto ampliamente conocido relacionado con H.",
+      "respuesta": "hejemplo"
+    }
+  ],
+  "I": [
+    {
+      "pregunta": "Termina con la letra I: Término científico.",
+      "respuesta": "iciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra I: Corriente o elemento artístico.",
+      "respuesta": "iarte"
+    },
+    {
+      "pregunta": "Contiene la letra I: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "ilibro"
+    },
+    {
+      "pregunta": "Contiene la letra I: Obra o autor literario.",
+      "respuesta": "ilibro"
+    },
+    {
+      "pregunta": "Contiene la letra I: Concepto ampliamente conocido relacionado con I.",
+      "respuesta": "iejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra I: Corriente o elemento artístico.",
+      "respuesta": "iarte"
+    },
+    {
+      "pregunta": "Contiene la letra I: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "icomida"
+    },
+    {
+      "pregunta": "Empieza con la letra I: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "iarte"
+    },
+    {
+      "pregunta": "Contiene la letra I: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "iciencia"
+    },
+    {
+      "pregunta": "Contiene la letra I: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "ilugar"
+    },
+    {
+      "pregunta": "Contiene la letra I: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "iciencia"
+    },
+    {
+      "pregunta": "Contiene la letra I: Evento o personaje histórico.",
+      "respuesta": "ihistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra I: Obra o autor literario.",
+      "respuesta": "ilibro"
+    },
+    {
+      "pregunta": "Termina con la letra I: Corriente o elemento artístico.",
+      "respuesta": "iarte"
+    },
+    {
+      "pregunta": "Termina con la letra I: Evento o personaje histórico.",
+      "respuesta": "ihistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra I: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "ilugar"
+    },
+    {
+      "pregunta": "Empieza con la letra I: Concepto ampliamente conocido relacionado con I.",
+      "respuesta": "iejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra I: Término o disciplina deportiva.",
+      "respuesta": "ideporte"
+    },
+    {
+      "pregunta": "Empieza con la letra I: Elemento de la cultura argentina.",
+      "respuesta": "iargentino"
+    },
+    {
+      "pregunta": "Termina con la letra I: Plato o ingrediente típico.",
+      "respuesta": "icomida"
+    },
+    {
+      "pregunta": "Contiene la letra I: Concepto ampliamente conocido relacionado con I, pero de manera compleja o poco común.",
+      "respuesta": "iejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra I: Evento o personaje histórico.",
+      "respuesta": "ihistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra I: Plato o ingrediente típico.",
+      "respuesta": "icomida"
+    },
+    {
+      "pregunta": "Empieza con la letra I: Elemento de la cultura argentina, pero de manera compleja o poco común.",
+      "respuesta": "iargentino"
+    },
+    {
+      "pregunta": "Termina con la letra I: Lugar geográfico o accidente natural.",
+      "respuesta": "ilugar"
+    },
+    {
+      "pregunta": "Contiene la letra I: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "iglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra I: Término o disciplina deportiva.",
+      "respuesta": "ideporte"
+    },
+    {
+      "pregunta": "Termina con la letra I: Corriente o elemento artístico.",
+      "respuesta": "iarte"
+    },
+    {
+      "pregunta": "Termina con la letra I: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "iarte"
+    },
+    {
+      "pregunta": "Empieza con la letra I: Término o disciplina deportiva.",
+      "respuesta": "ideporte"
+    },
+    {
+      "pregunta": "Termina con la letra I: Fenómeno cultural o artístico global.",
+      "respuesta": "iglobal"
+    },
+    {
+      "pregunta": "Termina con la letra I: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "icomida"
+    },
+    {
+      "pregunta": "Contiene la letra I: Concepto ampliamente conocido relacionado con I.",
+      "respuesta": "iejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra I: Término o disciplina deportiva.",
+      "respuesta": "ideporte"
+    },
+    {
+      "pregunta": "Empieza con la letra I: Fenómeno cultural o artístico global.",
+      "respuesta": "iglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra I: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "iciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra I: Concepto ampliamente conocido relacionado con I.",
+      "respuesta": "iejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra I: Término o disciplina deportiva.",
+      "respuesta": "ideporte"
+    },
+    {
+      "pregunta": "Contiene la letra I: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "ideporte"
+    },
+    {
+      "pregunta": "Empieza con la letra I: Evento o personaje histórico.",
+      "respuesta": "ihistoria"
+    },
+    {
+      "pregunta": "Contiene la letra I: Evento o personaje histórico.",
+      "respuesta": "ihistoria"
+    },
+    {
+      "pregunta": "Termina con la letra I: Concepto ampliamente conocido relacionado con I.",
+      "respuesta": "iejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra I: Elemento de la cultura chilena.",
+      "respuesta": "ichileno"
+    },
+    {
+      "pregunta": "Termina con la letra I: Concepto ampliamente conocido relacionado con I.",
+      "respuesta": "iejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra I: Concepto ampliamente conocido relacionado con I, pero de manera compleja o poco común.",
+      "respuesta": "iejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra I: Elemento de la cultura chilena.",
+      "respuesta": "ichileno"
+    },
+    {
+      "pregunta": "Termina con la letra I: Lugar geográfico o accidente natural.",
+      "respuesta": "ilugar"
+    },
+    {
+      "pregunta": "Termina con la letra I: Plato o ingrediente típico.",
+      "respuesta": "icomida"
+    },
+    {
+      "pregunta": "Contiene la letra I: Término o disciplina deportiva.",
+      "respuesta": "ideporte"
+    },
+    {
+      "pregunta": "Termina con la letra I: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "iarte"
+    }
+  ],
+  "J": [
+    {
+      "pregunta": "Empieza con la letra J: Corriente o elemento artístico.",
+      "respuesta": "jarte"
+    },
+    {
+      "pregunta": "Termina con la letra J: Elemento de la cultura argentina.",
+      "respuesta": "jargentino"
+    },
+    {
+      "pregunta": "Empieza con la letra J: Fenómeno cultural o artístico global.",
+      "respuesta": "jglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra J: Plato o ingrediente típico.",
+      "respuesta": "jcomida"
+    },
+    {
+      "pregunta": "Termina con la letra J: Término o disciplina deportiva.",
+      "respuesta": "jdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra J: Corriente o elemento artístico.",
+      "respuesta": "jarte"
+    },
+    {
+      "pregunta": "Empieza con la letra J: Concepto ampliamente conocido relacionado con J.",
+      "respuesta": "jejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra J: Obra o autor literario.",
+      "respuesta": "jlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra J: Evento o personaje histórico.",
+      "respuesta": "jhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra J: Corriente o elemento artístico.",
+      "respuesta": "jarte"
+    },
+    {
+      "pregunta": "Termina con la letra J: Término o disciplina deportiva.",
+      "respuesta": "jdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra J: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "jdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra J: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "jlibro"
+    },
+    {
+      "pregunta": "Contiene la letra J: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "jarte"
+    },
+    {
+      "pregunta": "Contiene la letra J: Corriente o elemento artístico.",
+      "respuesta": "jarte"
+    },
+    {
+      "pregunta": "Contiene la letra J: Fenómeno cultural o artístico global.",
+      "respuesta": "jglobal"
+    },
+    {
+      "pregunta": "Contiene la letra J: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "jciencia"
+    },
+    {
+      "pregunta": "Contiene la letra J: Obra o autor literario.",
+      "respuesta": "jlibro"
+    },
+    {
+      "pregunta": "Termina con la letra J: Lugar geográfico o accidente natural.",
+      "respuesta": "jlugar"
+    },
+    {
+      "pregunta": "Contiene la letra J: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "jlibro"
+    },
+    {
+      "pregunta": "Termina con la letra J: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "jlugar"
+    },
+    {
+      "pregunta": "Contiene la letra J: Fenómeno cultural o artístico global.",
+      "respuesta": "jglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra J: Lugar geográfico o accidente natural.",
+      "respuesta": "jlugar"
+    },
+    {
+      "pregunta": "Termina con la letra J: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "jhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra J: Término científico.",
+      "respuesta": "jciencia"
+    },
+    {
+      "pregunta": "Contiene la letra J: Plato o ingrediente típico.",
+      "respuesta": "jcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra J: Plato o ingrediente típico.",
+      "respuesta": "jcomida"
+    },
+    {
+      "pregunta": "Termina con la letra J: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "jlibro"
+    },
+    {
+      "pregunta": "Termina con la letra J: Plato o ingrediente típico.",
+      "respuesta": "jcomida"
+    },
+    {
+      "pregunta": "Termina con la letra J: Término científico.",
+      "respuesta": "jciencia"
+    },
+    {
+      "pregunta": "Contiene la letra J: Término científico.",
+      "respuesta": "jciencia"
+    },
+    {
+      "pregunta": "Contiene la letra J: Fenómeno cultural o artístico global.",
+      "respuesta": "jglobal"
+    },
+    {
+      "pregunta": "Contiene la letra J: Evento o personaje histórico.",
+      "respuesta": "jhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra J: Plato o ingrediente típico.",
+      "respuesta": "jcomida"
+    },
+    {
+      "pregunta": "Contiene la letra J: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "jlibro"
+    },
+    {
+      "pregunta": "Contiene la letra J: Lugar geográfico o accidente natural.",
+      "respuesta": "jlugar"
+    },
+    {
+      "pregunta": "Termina con la letra J: Corriente o elemento artístico.",
+      "respuesta": "jarte"
+    },
+    {
+      "pregunta": "Termina con la letra J: Lugar geográfico o accidente natural.",
+      "respuesta": "jlugar"
+    },
+    {
+      "pregunta": "Termina con la letra J: Elemento de la cultura chilena.",
+      "respuesta": "jchileno"
+    },
+    {
+      "pregunta": "Contiene la letra J: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "jciencia"
+    },
+    {
+      "pregunta": "Termina con la letra J: Fenómeno cultural o artístico global.",
+      "respuesta": "jglobal"
+    },
+    {
+      "pregunta": "Termina con la letra J: Elemento de la cultura chilena.",
+      "respuesta": "jchileno"
+    },
+    {
+      "pregunta": "Termina con la letra J: Elemento de la cultura chilena, pero de manera compleja o poco común.",
+      "respuesta": "jchileno"
+    },
+    {
+      "pregunta": "Empieza con la letra J: Elemento de la cultura chilena.",
+      "respuesta": "jchileno"
+    },
+    {
+      "pregunta": "Empieza con la letra J: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "jcomida"
+    },
+    {
+      "pregunta": "Contiene la letra J: Corriente o elemento artístico.",
+      "respuesta": "jarte"
+    },
+    {
+      "pregunta": "Empieza con la letra J: Lugar geográfico o accidente natural.",
+      "respuesta": "jlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra J: Plato o ingrediente típico.",
+      "respuesta": "jcomida"
+    },
+    {
+      "pregunta": "Contiene la letra J: Obra o autor literario.",
+      "respuesta": "jlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra J: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "jciencia"
+    }
+  ],
+  "K": [
+    {
+      "pregunta": "Empieza con la letra K: Lugar geográfico o accidente natural.",
+      "respuesta": "klugar"
+    },
+    {
+      "pregunta": "Contiene la letra K: Concepto ampliamente conocido relacionado con K.",
+      "respuesta": "kejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra K: Fenómeno cultural o artístico global.",
+      "respuesta": "kglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Concepto ampliamente conocido relacionado con K.",
+      "respuesta": "kejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra K: Fenómeno cultural o artístico global.",
+      "respuesta": "kglobal"
+    },
+    {
+      "pregunta": "Contiene la letra K: Lugar geográfico o accidente natural.",
+      "respuesta": "klugar"
+    },
+    {
+      "pregunta": "Contiene la letra K: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "klibro"
+    },
+    {
+      "pregunta": "Termina con la letra K: Lugar geográfico o accidente natural.",
+      "respuesta": "klugar"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Término o disciplina deportiva.",
+      "respuesta": "kdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra K: Elemento de la cultura chilena.",
+      "respuesta": "kchileno"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "kciencia"
+    },
+    {
+      "pregunta": "Termina con la letra K: Término o disciplina deportiva.",
+      "respuesta": "kdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra K: Concepto ampliamente conocido relacionado con K.",
+      "respuesta": "kejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra K: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "klibro"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Evento o personaje histórico.",
+      "respuesta": "khistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "klibro"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Término científico.",
+      "respuesta": "kciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Fenómeno cultural o artístico global.",
+      "respuesta": "kglobal"
+    },
+    {
+      "pregunta": "Termina con la letra K: Evento o personaje histórico.",
+      "respuesta": "khistoria"
+    },
+    {
+      "pregunta": "Termina con la letra K: Corriente o elemento artístico.",
+      "respuesta": "karte"
+    },
+    {
+      "pregunta": "Termina con la letra K: Obra o autor literario.",
+      "respuesta": "klibro"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Término o disciplina deportiva.",
+      "respuesta": "kdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra K: Elemento de la cultura chilena.",
+      "respuesta": "kchileno"
+    },
+    {
+      "pregunta": "Contiene la letra K: Obra o autor literario.",
+      "respuesta": "klibro"
+    },
+    {
+      "pregunta": "Contiene la letra K: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "kciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Plato o ingrediente típico.",
+      "respuesta": "kcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Concepto ampliamente conocido relacionado con K.",
+      "respuesta": "kejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra K: Evento o personaje histórico.",
+      "respuesta": "khistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Obra o autor literario.",
+      "respuesta": "klibro"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "kcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Fenómeno cultural o artístico global.",
+      "respuesta": "kglobal"
+    },
+    {
+      "pregunta": "Contiene la letra K: Plato o ingrediente típico.",
+      "respuesta": "kcomida"
+    },
+    {
+      "pregunta": "Contiene la letra K: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "klibro"
+    },
+    {
+      "pregunta": "Contiene la letra K: Plato o ingrediente típico.",
+      "respuesta": "kcomida"
+    },
+    {
+      "pregunta": "Contiene la letra K: Término científico.",
+      "respuesta": "kciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Término científico.",
+      "respuesta": "kciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Evento o personaje histórico.",
+      "respuesta": "khistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Fenómeno cultural o artístico global.",
+      "respuesta": "kglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "klugar"
+    },
+    {
+      "pregunta": "Contiene la letra K: Concepto ampliamente conocido relacionado con K.",
+      "respuesta": "kejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra K: Corriente o elemento artístico.",
+      "respuesta": "karte"
+    },
+    {
+      "pregunta": "Termina con la letra K: Término o disciplina deportiva.",
+      "respuesta": "kdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "kdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Concepto ampliamente conocido relacionado con K, pero de manera compleja o poco común.",
+      "respuesta": "kejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra K: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "karte"
+    },
+    {
+      "pregunta": "Termina con la letra K: Corriente o elemento artístico.",
+      "respuesta": "karte"
+    },
+    {
+      "pregunta": "Empieza con la letra K: Concepto ampliamente conocido relacionado con K.",
+      "respuesta": "kejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra K: Obra o autor literario.",
+      "respuesta": "klibro"
+    },
+    {
+      "pregunta": "Termina con la letra K: Lugar geográfico o accidente natural.",
+      "respuesta": "klugar"
+    },
+    {
+      "pregunta": "Contiene la letra K: Fenómeno cultural o artístico global.",
+      "respuesta": "kglobal"
+    }
+  ],
+  "L": [
+    {
+      "pregunta": "Contiene la letra L: Concepto ampliamente conocido relacionado con L, pero de manera compleja o poco común.",
+      "respuesta": "lejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra L: Lugar geográfico o accidente natural.",
+      "respuesta": "llugar"
+    },
+    {
+      "pregunta": "Termina con la letra L: Obra o autor literario.",
+      "respuesta": "llibro"
+    },
+    {
+      "pregunta": "Empieza con la letra L: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "larte"
+    },
+    {
+      "pregunta": "Termina con la letra L: Concepto ampliamente conocido relacionado con L.",
+      "respuesta": "lejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra L: Elemento de la cultura chilena.",
+      "respuesta": "lchileno"
+    },
+    {
+      "pregunta": "Empieza con la letra L: Evento o personaje histórico.",
+      "respuesta": "lhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra L: Concepto ampliamente conocido relacionado con L.",
+      "respuesta": "lejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra L: Fenómeno cultural o artístico global.",
+      "respuesta": "lglobal"
+    },
+    {
+      "pregunta": "Termina con la letra L: Término o disciplina deportiva.",
+      "respuesta": "ldeporte"
+    },
+    {
+      "pregunta": "Contiene la letra L: Corriente o elemento artístico.",
+      "respuesta": "larte"
+    },
+    {
+      "pregunta": "Empieza con la letra L: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "lglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra L: Término científico.",
+      "respuesta": "lciencia"
+    },
+    {
+      "pregunta": "Contiene la letra L: Lugar geográfico o accidente natural.",
+      "respuesta": "llugar"
+    },
+    {
+      "pregunta": "Empieza con la letra L: Plato o ingrediente típico.",
+      "respuesta": "lcomida"
+    },
+    {
+      "pregunta": "Termina con la letra L: Elemento de la cultura argentina.",
+      "respuesta": "largentino"
+    },
+    {
+      "pregunta": "Termina con la letra L: Elemento de la cultura chilena.",
+      "respuesta": "lchileno"
+    },
+    {
+      "pregunta": "Termina con la letra L: Término o disciplina deportiva.",
+      "respuesta": "ldeporte"
+    },
+    {
+      "pregunta": "Contiene la letra L: Término científico.",
+      "respuesta": "lciencia"
+    },
+    {
+      "pregunta": "Contiene la letra L: Obra o autor literario.",
+      "respuesta": "llibro"
+    },
+    {
+      "pregunta": "Termina con la letra L: Elemento de la cultura chilena, pero de manera compleja o poco común.",
+      "respuesta": "lchileno"
+    },
+    {
+      "pregunta": "Empieza con la letra L: Término o disciplina deportiva.",
+      "respuesta": "ldeporte"
+    },
+    {
+      "pregunta": "Contiene la letra L: Concepto ampliamente conocido relacionado con L.",
+      "respuesta": "lejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra L: Concepto ampliamente conocido relacionado con L.",
+      "respuesta": "lejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra L: Lugar geográfico o accidente natural.",
+      "respuesta": "llugar"
+    },
+    {
+      "pregunta": "Termina con la letra L: Término o disciplina deportiva.",
+      "respuesta": "ldeporte"
+    },
+    {
+      "pregunta": "Termina con la letra L: Elemento de la cultura chilena.",
+      "respuesta": "lchileno"
+    },
+    {
+      "pregunta": "Empieza con la letra L: Plato o ingrediente típico.",
+      "respuesta": "lcomida"
+    },
+    {
+      "pregunta": "Termina con la letra L: Elemento de la cultura chilena, pero de manera compleja o poco común.",
+      "respuesta": "lchileno"
+    },
+    {
+      "pregunta": "Termina con la letra L: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "ldeporte"
+    },
+    {
+      "pregunta": "Termina con la letra L: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "llugar"
+    },
+    {
+      "pregunta": "Termina con la letra L: Plato o ingrediente típico.",
+      "respuesta": "lcomida"
+    },
+    {
+      "pregunta": "Termina con la letra L: Término o disciplina deportiva.",
+      "respuesta": "ldeporte"
+    },
+    {
+      "pregunta": "Contiene la letra L: Término científico.",
+      "respuesta": "lciencia"
+    },
+    {
+      "pregunta": "Termina con la letra L: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "lglobal"
+    },
+    {
+      "pregunta": "Contiene la letra L: Lugar geográfico o accidente natural.",
+      "respuesta": "llugar"
+    },
+    {
+      "pregunta": "Contiene la letra L: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "llugar"
+    },
+    {
+      "pregunta": "Termina con la letra L: Concepto ampliamente conocido relacionado con L.",
+      "respuesta": "lejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra L: Término científico.",
+      "respuesta": "lciencia"
+    },
+    {
+      "pregunta": "Contiene la letra L: Evento o personaje histórico.",
+      "respuesta": "lhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra L: Obra o autor literario.",
+      "respuesta": "llibro"
+    },
+    {
+      "pregunta": "Empieza con la letra L: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "lciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra L: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "llibro"
+    },
+    {
+      "pregunta": "Termina con la letra L: Término científico.",
+      "respuesta": "lciencia"
+    },
+    {
+      "pregunta": "Termina con la letra L: Elemento de la cultura argentina, pero de manera compleja o poco común.",
+      "respuesta": "largentino"
+    },
+    {
+      "pregunta": "Contiene la letra L: Fenómeno cultural o artístico global.",
+      "respuesta": "lglobal"
+    },
+    {
+      "pregunta": "Contiene la letra L: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "lciencia"
+    },
+    {
+      "pregunta": "Contiene la letra L: Plato o ingrediente típico.",
+      "respuesta": "lcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra L: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "larte"
+    },
+    {
+      "pregunta": "Contiene la letra L: Fenómeno cultural o artístico global.",
+      "respuesta": "lglobal"
+    }
+  ],
+  "M": [
+    {
+      "pregunta": "Empieza con la letra M: Término o disciplina deportiva.",
+      "respuesta": "mdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra M: Lugar geográfico o accidente natural.",
+      "respuesta": "mlugar"
+    },
+    {
+      "pregunta": "Termina con la letra M: Término o disciplina deportiva.",
+      "respuesta": "mdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra M: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "mhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra M: Lugar geográfico o accidente natural.",
+      "respuesta": "mlugar"
+    },
+    {
+      "pregunta": "Contiene la letra M: Lugar geográfico o accidente natural.",
+      "respuesta": "mlugar"
+    },
+    {
+      "pregunta": "Termina con la letra M: Concepto ampliamente conocido relacionado con M.",
+      "respuesta": "mejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra M: Concepto ampliamente conocido relacionado con M.",
+      "respuesta": "mejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra M: Obra o autor literario.",
+      "respuesta": "mlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra M: Elemento de la cultura chilena.",
+      "respuesta": "mchileno"
+    },
+    {
+      "pregunta": "Contiene la letra M: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "mhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra M: Concepto ampliamente conocido relacionado con M.",
+      "respuesta": "mejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra M: Evento o personaje histórico.",
+      "respuesta": "mhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra M: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "mlibro"
+    },
+    {
+      "pregunta": "Termina con la letra M: Corriente o elemento artístico.",
+      "respuesta": "marte"
+    },
+    {
+      "pregunta": "Contiene la letra M: Corriente o elemento artístico.",
+      "respuesta": "marte"
+    },
+    {
+      "pregunta": "Termina con la letra M: Concepto ampliamente conocido relacionado con M.",
+      "respuesta": "mejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra M: Fenómeno cultural o artístico global.",
+      "respuesta": "mglobal"
+    },
+    {
+      "pregunta": "Termina con la letra M: Corriente o elemento artístico.",
+      "respuesta": "marte"
+    },
+    {
+      "pregunta": "Empieza con la letra M: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "mdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra M: Evento o personaje histórico.",
+      "respuesta": "mhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra M: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "mlugar"
+    },
+    {
+      "pregunta": "Termina con la letra M: Lugar geográfico o accidente natural.",
+      "respuesta": "mlugar"
+    },
+    {
+      "pregunta": "Contiene la letra M: Lugar geográfico o accidente natural.",
+      "respuesta": "mlugar"
+    },
+    {
+      "pregunta": "Termina con la letra M: Plato o ingrediente típico.",
+      "respuesta": "mcomida"
+    },
+    {
+      "pregunta": "Termina con la letra M: Concepto ampliamente conocido relacionado con M.",
+      "respuesta": "mejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra M: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "mhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra M: Término o disciplina deportiva.",
+      "respuesta": "mdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra M: Concepto ampliamente conocido relacionado con M, pero de manera compleja o poco común.",
+      "respuesta": "mejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra M: Elemento de la cultura argentina, pero de manera compleja o poco común.",
+      "respuesta": "margentino"
+    },
+    {
+      "pregunta": "Empieza con la letra M: Lugar geográfico o accidente natural.",
+      "respuesta": "mlugar"
+    },
+    {
+      "pregunta": "Contiene la letra M: Obra o autor literario.",
+      "respuesta": "mlibro"
+    },
+    {
+      "pregunta": "Contiene la letra M: Corriente o elemento artístico.",
+      "respuesta": "marte"
+    },
+    {
+      "pregunta": "Empieza con la letra M: Elemento de la cultura chilena.",
+      "respuesta": "mchileno"
+    },
+    {
+      "pregunta": "Termina con la letra M: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "mhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra M: Concepto ampliamente conocido relacionado con M.",
+      "respuesta": "mejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra M: Evento o personaje histórico.",
+      "respuesta": "mhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra M: Lugar geográfico o accidente natural.",
+      "respuesta": "mlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra M: Lugar geográfico o accidente natural.",
+      "respuesta": "mlugar"
+    },
+    {
+      "pregunta": "Contiene la letra M: Término científico.",
+      "respuesta": "mciencia"
+    },
+    {
+      "pregunta": "Termina con la letra M: Obra o autor literario.",
+      "respuesta": "mlibro"
+    },
+    {
+      "pregunta": "Contiene la letra M: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "mcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra M: Corriente o elemento artístico.",
+      "respuesta": "marte"
+    },
+    {
+      "pregunta": "Contiene la letra M: Lugar geográfico o accidente natural.",
+      "respuesta": "mlugar"
+    },
+    {
+      "pregunta": "Contiene la letra M: Corriente o elemento artístico.",
+      "respuesta": "marte"
+    },
+    {
+      "pregunta": "Contiene la letra M: Lugar geográfico o accidente natural.",
+      "respuesta": "mlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra M: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "mlibro"
+    },
+    {
+      "pregunta": "Termina con la letra M: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "mlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra M: Concepto ampliamente conocido relacionado con M.",
+      "respuesta": "mejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra M: Término científico.",
+      "respuesta": "mciencia"
+    }
+  ],
+  "N": [
+    {
+      "pregunta": "Empieza con la letra N: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "nlugar"
+    },
+    {
+      "pregunta": "Contiene la letra N: Fenómeno cultural o artístico global.",
+      "respuesta": "nglobal"
+    },
+    {
+      "pregunta": "Contiene la letra N: Elemento de la cultura argentina.",
+      "respuesta": "nargentino"
+    },
+    {
+      "pregunta": "Contiene la letra N: Lugar geográfico o accidente natural.",
+      "respuesta": "nlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra N: Término científico.",
+      "respuesta": "nciencia"
+    },
+    {
+      "pregunta": "Contiene la letra N: Elemento de la cultura chilena.",
+      "respuesta": "nchileno"
+    },
+    {
+      "pregunta": "Contiene la letra N: Plato o ingrediente típico.",
+      "respuesta": "ncomida"
+    },
+    {
+      "pregunta": "Termina con la letra N: Fenómeno cultural o artístico global.",
+      "respuesta": "nglobal"
+    },
+    {
+      "pregunta": "Termina con la letra N: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "nhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra N: Concepto ampliamente conocido relacionado con N, pero de manera compleja o poco común.",
+      "respuesta": "nejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra N: Plato o ingrediente típico.",
+      "respuesta": "ncomida"
+    },
+    {
+      "pregunta": "Termina con la letra N: Concepto ampliamente conocido relacionado con N, pero de manera compleja o poco común.",
+      "respuesta": "nejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra N: Lugar geográfico o accidente natural.",
+      "respuesta": "nlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra N: Evento o personaje histórico.",
+      "respuesta": "nhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra N: Fenómeno cultural o artístico global.",
+      "respuesta": "nglobal"
+    },
+    {
+      "pregunta": "Termina con la letra N: Corriente o elemento artístico.",
+      "respuesta": "narte"
+    },
+    {
+      "pregunta": "Contiene la letra N: Elemento de la cultura argentina, pero de manera compleja o poco común.",
+      "respuesta": "nargentino"
+    },
+    {
+      "pregunta": "Termina con la letra N: Lugar geográfico o accidente natural.",
+      "respuesta": "nlugar"
+    },
+    {
+      "pregunta": "Termina con la letra N: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "nglobal"
+    },
+    {
+      "pregunta": "Contiene la letra N: Plato o ingrediente típico.",
+      "respuesta": "ncomida"
+    },
+    {
+      "pregunta": "Empieza con la letra N: Elemento de la cultura argentina.",
+      "respuesta": "nargentino"
+    },
+    {
+      "pregunta": "Termina con la letra N: Lugar geográfico o accidente natural.",
+      "respuesta": "nlugar"
+    },
+    {
+      "pregunta": "Contiene la letra N: Obra o autor literario.",
+      "respuesta": "nlibro"
+    },
+    {
+      "pregunta": "Contiene la letra N: Término científico.",
+      "respuesta": "nciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra N: Corriente o elemento artístico.",
+      "respuesta": "narte"
+    },
+    {
+      "pregunta": "Empieza con la letra N: Corriente o elemento artístico.",
+      "respuesta": "narte"
+    },
+    {
+      "pregunta": "Empieza con la letra N: Plato o ingrediente típico.",
+      "respuesta": "ncomida"
+    },
+    {
+      "pregunta": "Termina con la letra N: Obra o autor literario.",
+      "respuesta": "nlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra N: Obra o autor literario.",
+      "respuesta": "nlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra N: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "nlugar"
+    },
+    {
+      "pregunta": "Contiene la letra N: Concepto ampliamente conocido relacionado con N.",
+      "respuesta": "nejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra N: Elemento de la cultura argentina.",
+      "respuesta": "nargentino"
+    },
+    {
+      "pregunta": "Empieza con la letra N: Evento o personaje histórico.",
+      "respuesta": "nhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra N: Elemento de la cultura chilena.",
+      "respuesta": "nchileno"
+    },
+    {
+      "pregunta": "Empieza con la letra N: Obra o autor literario.",
+      "respuesta": "nlibro"
+    },
+    {
+      "pregunta": "Termina con la letra N: Evento o personaje histórico.",
+      "respuesta": "nhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra N: Corriente o elemento artístico.",
+      "respuesta": "narte"
+    },
+    {
+      "pregunta": "Empieza con la letra N: Término o disciplina deportiva.",
+      "respuesta": "ndeporte"
+    },
+    {
+      "pregunta": "Termina con la letra N: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "narte"
+    },
+    {
+      "pregunta": "Empieza con la letra N: Término o disciplina deportiva.",
+      "respuesta": "ndeporte"
+    },
+    {
+      "pregunta": "Termina con la letra N: Término científico.",
+      "respuesta": "nciencia"
+    },
+    {
+      "pregunta": "Contiene la letra N: Elemento de la cultura argentina, pero de manera compleja o poco común.",
+      "respuesta": "nargentino"
+    },
+    {
+      "pregunta": "Contiene la letra N: Término o disciplina deportiva.",
+      "respuesta": "ndeporte"
+    },
+    {
+      "pregunta": "Termina con la letra N: Concepto ampliamente conocido relacionado con N, pero de manera compleja o poco común.",
+      "respuesta": "nejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra N: Evento o personaje histórico.",
+      "respuesta": "nhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra N: Fenómeno cultural o artístico global.",
+      "respuesta": "nglobal"
+    },
+    {
+      "pregunta": "Contiene la letra N: Corriente o elemento artístico.",
+      "respuesta": "narte"
+    },
+    {
+      "pregunta": "Termina con la letra N: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "nhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra N: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "narte"
+    },
+    {
+      "pregunta": "Contiene la letra N: Corriente o elemento artístico.",
+      "respuesta": "narte"
+    }
+  ],
+  "Ñ": [
+    {
+      "pregunta": "Contiene la letra Ñ: Elemento de la cultura argentina.",
+      "respuesta": "ñargentino"
+    },
+    {
+      "pregunta": "Termina con la letra Ñ: Fenómeno cultural o artístico global.",
+      "respuesta": "ñglobal"
+    },
+    {
+      "pregunta": "Contiene la letra Ñ: Obra o autor literario.",
+      "respuesta": "ñlibro"
+    },
+    {
+      "pregunta": "Contiene la letra Ñ: Lugar geográfico o accidente natural.",
+      "respuesta": "ñlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Término o disciplina deportiva.",
+      "respuesta": "ñdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra Ñ: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "ñciencia"
+    },
+    {
+      "pregunta": "Contiene la letra Ñ: Término o disciplina deportiva.",
+      "respuesta": "ñdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Corriente o elemento artístico.",
+      "respuesta": "ñarte"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Lugar geográfico o accidente natural.",
+      "respuesta": "ñlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Concepto ampliamente conocido relacionado con Ñ.",
+      "respuesta": "ñejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra Ñ: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "ñlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Elemento de la cultura argentina, pero de manera compleja o poco común.",
+      "respuesta": "ñargentino"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Evento o personaje histórico.",
+      "respuesta": "ñhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra Ñ: Corriente o elemento artístico.",
+      "respuesta": "ñarte"
+    },
+    {
+      "pregunta": "Contiene la letra Ñ: Evento o personaje histórico.",
+      "respuesta": "ñhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra Ñ: Corriente o elemento artístico.",
+      "respuesta": "ñarte"
+    },
+    {
+      "pregunta": "Contiene la letra Ñ: Término o disciplina deportiva.",
+      "respuesta": "ñdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Evento o personaje histórico.",
+      "respuesta": "ñhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra Ñ: Término científico.",
+      "respuesta": "ñciencia"
+    },
+    {
+      "pregunta": "Contiene la letra Ñ: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "ñdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra Ñ: Corriente o elemento artístico.",
+      "respuesta": "ñarte"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Obra o autor literario.",
+      "respuesta": "ñlibro"
+    },
+    {
+      "pregunta": "Termina con la letra Ñ: Evento o personaje histórico.",
+      "respuesta": "ñhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra Ñ: Concepto ampliamente conocido relacionado con Ñ.",
+      "respuesta": "ñejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra Ñ: Evento o personaje histórico.",
+      "respuesta": "ñhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Plato o ingrediente típico.",
+      "respuesta": "ñcomida"
+    },
+    {
+      "pregunta": "Contiene la letra Ñ: Término científico.",
+      "respuesta": "ñciencia"
+    },
+    {
+      "pregunta": "Contiene la letra Ñ: Término o disciplina deportiva.",
+      "respuesta": "ñdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Elemento de la cultura chilena.",
+      "respuesta": "ñchileno"
+    },
+    {
+      "pregunta": "Contiene la letra Ñ: Término o disciplina deportiva.",
+      "respuesta": "ñdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra Ñ: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "ñarte"
+    },
+    {
+      "pregunta": "Termina con la letra Ñ: Corriente o elemento artístico.",
+      "respuesta": "ñarte"
+    },
+    {
+      "pregunta": "Termina con la letra Ñ: Fenómeno cultural o artístico global.",
+      "respuesta": "ñglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Lugar geográfico o accidente natural.",
+      "respuesta": "ñlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Evento o personaje histórico.",
+      "respuesta": "ñhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra Ñ: Plato o ingrediente típico.",
+      "respuesta": "ñcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Plato o ingrediente típico.",
+      "respuesta": "ñcomida"
+    },
+    {
+      "pregunta": "Termina con la letra Ñ: Término o disciplina deportiva.",
+      "respuesta": "ñdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra Ñ: Obra o autor literario.",
+      "respuesta": "ñlibro"
+    },
+    {
+      "pregunta": "Termina con la letra Ñ: Término científico.",
+      "respuesta": "ñciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "ñlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Término o disciplina deportiva.",
+      "respuesta": "ñdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra Ñ: Fenómeno cultural o artístico global.",
+      "respuesta": "ñglobal"
+    },
+    {
+      "pregunta": "Contiene la letra Ñ: Obra o autor literario.",
+      "respuesta": "ñlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Término científico.",
+      "respuesta": "ñciencia"
+    },
+    {
+      "pregunta": "Termina con la letra Ñ: Evento o personaje histórico.",
+      "respuesta": "ñhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "ñglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Obra o autor literario.",
+      "respuesta": "ñlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra Ñ: Lugar geográfico o accidente natural.",
+      "respuesta": "ñlugar"
+    },
+    {
+      "pregunta": "Termina con la letra Ñ: Lugar geográfico o accidente natural.",
+      "respuesta": "ñlugar"
+    }
+  ],
+  "O": [
+    {
+      "pregunta": "Contiene la letra O: Lugar geográfico o accidente natural.",
+      "respuesta": "olugar"
+    },
+    {
+      "pregunta": "Termina con la letra O: Obra o autor literario.",
+      "respuesta": "olibro"
+    },
+    {
+      "pregunta": "Empieza con la letra O: Elemento de la cultura argentina.",
+      "respuesta": "oargentino"
+    },
+    {
+      "pregunta": "Termina con la letra O: Obra o autor literario.",
+      "respuesta": "olibro"
+    },
+    {
+      "pregunta": "Empieza con la letra O: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "olugar"
+    },
+    {
+      "pregunta": "Termina con la letra O: Concepto ampliamente conocido relacionado con O, pero de manera compleja o poco común.",
+      "respuesta": "oejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra O: Concepto ampliamente conocido relacionado con O, pero de manera compleja o poco común.",
+      "respuesta": "oejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra O: Término científico.",
+      "respuesta": "ociencia"
+    },
+    {
+      "pregunta": "Contiene la letra O: Elemento de la cultura argentina, pero de manera compleja o poco común.",
+      "respuesta": "oargentino"
+    },
+    {
+      "pregunta": "Empieza con la letra O: Término científico.",
+      "respuesta": "ociencia"
+    },
+    {
+      "pregunta": "Contiene la letra O: Lugar geográfico o accidente natural.",
+      "respuesta": "olugar"
+    },
+    {
+      "pregunta": "Termina con la letra O: Obra o autor literario.",
+      "respuesta": "olibro"
+    },
+    {
+      "pregunta": "Termina con la letra O: Concepto ampliamente conocido relacionado con O, pero de manera compleja o poco común.",
+      "respuesta": "oejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra O: Plato o ingrediente típico.",
+      "respuesta": "ocomida"
+    },
+    {
+      "pregunta": "Contiene la letra O: Obra o autor literario.",
+      "respuesta": "olibro"
+    },
+    {
+      "pregunta": "Empieza con la letra O: Lugar geográfico o accidente natural.",
+      "respuesta": "olugar"
+    },
+    {
+      "pregunta": "Empieza con la letra O: Término o disciplina deportiva.",
+      "respuesta": "odeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra O: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "oglobal"
+    },
+    {
+      "pregunta": "Contiene la letra O: Término científico.",
+      "respuesta": "ociencia"
+    },
+    {
+      "pregunta": "Contiene la letra O: Concepto ampliamente conocido relacionado con O.",
+      "respuesta": "oejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra O: Término o disciplina deportiva.",
+      "respuesta": "odeporte"
+    },
+    {
+      "pregunta": "Termina con la letra O: Lugar geográfico o accidente natural.",
+      "respuesta": "olugar"
+    },
+    {
+      "pregunta": "Contiene la letra O: Término científico.",
+      "respuesta": "ociencia"
+    },
+    {
+      "pregunta": "Termina con la letra O: Plato o ingrediente típico.",
+      "respuesta": "ocomida"
+    },
+    {
+      "pregunta": "Contiene la letra O: Evento o personaje histórico.",
+      "respuesta": "ohistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra O: Lugar geográfico o accidente natural.",
+      "respuesta": "olugar"
+    },
+    {
+      "pregunta": "Termina con la letra O: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "ocomida"
+    },
+    {
+      "pregunta": "Termina con la letra O: Término científico.",
+      "respuesta": "ociencia"
+    },
+    {
+      "pregunta": "Termina con la letra O: Obra o autor literario.",
+      "respuesta": "olibro"
+    },
+    {
+      "pregunta": "Termina con la letra O: Plato o ingrediente típico.",
+      "respuesta": "ocomida"
+    },
+    {
+      "pregunta": "Contiene la letra O: Corriente o elemento artístico.",
+      "respuesta": "oarte"
+    },
+    {
+      "pregunta": "Empieza con la letra O: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "olugar"
+    },
+    {
+      "pregunta": "Contiene la letra O: Corriente o elemento artístico.",
+      "respuesta": "oarte"
+    },
+    {
+      "pregunta": "Contiene la letra O: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "odeporte"
+    },
+    {
+      "pregunta": "Termina con la letra O: Elemento de la cultura argentina.",
+      "respuesta": "oargentino"
+    },
+    {
+      "pregunta": "Contiene la letra O: Fenómeno cultural o artístico global.",
+      "respuesta": "oglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra O: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "oarte"
+    },
+    {
+      "pregunta": "Termina con la letra O: Plato o ingrediente típico.",
+      "respuesta": "ocomida"
+    },
+    {
+      "pregunta": "Termina con la letra O: Fenómeno cultural o artístico global.",
+      "respuesta": "oglobal"
+    },
+    {
+      "pregunta": "Contiene la letra O: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "oglobal"
+    },
+    {
+      "pregunta": "Contiene la letra O: Evento o personaje histórico.",
+      "respuesta": "ohistoria"
+    },
+    {
+      "pregunta": "Termina con la letra O: Obra o autor literario.",
+      "respuesta": "olibro"
+    },
+    {
+      "pregunta": "Termina con la letra O: Plato o ingrediente típico.",
+      "respuesta": "ocomida"
+    },
+    {
+      "pregunta": "Empieza con la letra O: Obra o autor literario.",
+      "respuesta": "olibro"
+    },
+    {
+      "pregunta": "Termina con la letra O: Lugar geográfico o accidente natural.",
+      "respuesta": "olugar"
+    },
+    {
+      "pregunta": "Contiene la letra O: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "oglobal"
+    },
+    {
+      "pregunta": "Contiene la letra O: Término o disciplina deportiva.",
+      "respuesta": "odeporte"
+    },
+    {
+      "pregunta": "Contiene la letra O: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "ociencia"
+    },
+    {
+      "pregunta": "Empieza con la letra O: Fenómeno cultural o artístico global.",
+      "respuesta": "oglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra O: Elemento de la cultura argentina, pero de manera compleja o poco común.",
+      "respuesta": "oargentino"
+    }
+  ],
+  "P": [
+    {
+      "pregunta": "Contiene la letra P: Concepto ampliamente conocido relacionado con P.",
+      "respuesta": "pejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra P: Concepto ampliamente conocido relacionado con P.",
+      "respuesta": "pejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra P: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "plibro"
+    },
+    {
+      "pregunta": "Contiene la letra P: Plato o ingrediente típico.",
+      "respuesta": "pcomida"
+    },
+    {
+      "pregunta": "Termina con la letra P: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "pciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra P: Corriente o elemento artístico.",
+      "respuesta": "parte"
+    },
+    {
+      "pregunta": "Empieza con la letra P: Elemento de la cultura argentina, pero de manera compleja o poco común.",
+      "respuesta": "pargentino"
+    },
+    {
+      "pregunta": "Empieza con la letra P: Evento o personaje histórico.",
+      "respuesta": "phistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra P: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "pcomida"
+    },
+    {
+      "pregunta": "Contiene la letra P: Fenómeno cultural o artístico global.",
+      "respuesta": "pglobal"
+    },
+    {
+      "pregunta": "Contiene la letra P: Lugar geográfico o accidente natural.",
+      "respuesta": "plugar"
+    },
+    {
+      "pregunta": "Contiene la letra P: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "pdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra P: Lugar geográfico o accidente natural.",
+      "respuesta": "plugar"
+    },
+    {
+      "pregunta": "Termina con la letra P: Término científico.",
+      "respuesta": "pciencia"
+    },
+    {
+      "pregunta": "Contiene la letra P: Lugar geográfico o accidente natural.",
+      "respuesta": "plugar"
+    },
+    {
+      "pregunta": "Contiene la letra P: Plato o ingrediente típico.",
+      "respuesta": "pcomida"
+    },
+    {
+      "pregunta": "Termina con la letra P: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "pciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra P: Obra o autor literario.",
+      "respuesta": "plibro"
+    },
+    {
+      "pregunta": "Contiene la letra P: Término o disciplina deportiva.",
+      "respuesta": "pdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra P: Término o disciplina deportiva.",
+      "respuesta": "pdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra P: Lugar geográfico o accidente natural.",
+      "respuesta": "plugar"
+    },
+    {
+      "pregunta": "Empieza con la letra P: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "pciencia"
+    },
+    {
+      "pregunta": "Termina con la letra P: Obra o autor literario.",
+      "respuesta": "plibro"
+    },
+    {
+      "pregunta": "Empieza con la letra P: Obra o autor literario.",
+      "respuesta": "plibro"
+    },
+    {
+      "pregunta": "Termina con la letra P: Término o disciplina deportiva.",
+      "respuesta": "pdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra P: Corriente o elemento artístico.",
+      "respuesta": "parte"
+    },
+    {
+      "pregunta": "Termina con la letra P: Fenómeno cultural o artístico global.",
+      "respuesta": "pglobal"
+    },
+    {
+      "pregunta": "Contiene la letra P: Elemento de la cultura chilena.",
+      "respuesta": "pchileno"
+    },
+    {
+      "pregunta": "Empieza con la letra P: Elemento de la cultura argentina.",
+      "respuesta": "pargentino"
+    },
+    {
+      "pregunta": "Empieza con la letra P: Concepto ampliamente conocido relacionado con P.",
+      "respuesta": "pejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra P: Lugar geográfico o accidente natural.",
+      "respuesta": "plugar"
+    },
+    {
+      "pregunta": "Contiene la letra P: Concepto ampliamente conocido relacionado con P, pero de manera compleja o poco común.",
+      "respuesta": "pejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra P: Corriente o elemento artístico.",
+      "respuesta": "parte"
+    },
+    {
+      "pregunta": "Empieza con la letra P: Plato o ingrediente típico.",
+      "respuesta": "pcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra P: Concepto ampliamente conocido relacionado con P.",
+      "respuesta": "pejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra P: Concepto ampliamente conocido relacionado con P.",
+      "respuesta": "pejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra P: Corriente o elemento artístico.",
+      "respuesta": "parte"
+    },
+    {
+      "pregunta": "Termina con la letra P: Plato o ingrediente típico.",
+      "respuesta": "pcomida"
+    },
+    {
+      "pregunta": "Termina con la letra P: Elemento de la cultura chilena.",
+      "respuesta": "pchileno"
+    },
+    {
+      "pregunta": "Termina con la letra P: Corriente o elemento artístico.",
+      "respuesta": "parte"
+    },
+    {
+      "pregunta": "Contiene la letra P: Término científico.",
+      "respuesta": "pciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra P: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "pcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra P: Corriente o elemento artístico.",
+      "respuesta": "parte"
+    },
+    {
+      "pregunta": "Contiene la letra P: Evento o personaje histórico.",
+      "respuesta": "phistoria"
+    },
+    {
+      "pregunta": "Contiene la letra P: Obra o autor literario.",
+      "respuesta": "plibro"
+    },
+    {
+      "pregunta": "Termina con la letra P: Obra o autor literario.",
+      "respuesta": "plibro"
+    },
+    {
+      "pregunta": "Contiene la letra P: Obra o autor literario.",
+      "respuesta": "plibro"
+    },
+    {
+      "pregunta": "Contiene la letra P: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "plibro"
+    },
+    {
+      "pregunta": "Contiene la letra P: Plato o ingrediente típico.",
+      "respuesta": "pcomida"
+    },
+    {
+      "pregunta": "Termina con la letra P: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "plibro"
+    }
+  ],
+  "Q": [
+    {
+      "pregunta": "Contiene la letra Q: Concepto ampliamente conocido relacionado con Q.",
+      "respuesta": "qejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra Q: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "qarte"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "qlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra Q: Plato o ingrediente típico.",
+      "respuesta": "qcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra Q: Fenómeno cultural o artístico global.",
+      "respuesta": "qglobal"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "qdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Lugar geográfico o accidente natural.",
+      "respuesta": "qlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra Q: Elemento de la cultura chilena, pero de manera compleja o poco común.",
+      "respuesta": "qchileno"
+    },
+    {
+      "pregunta": "Empieza con la letra Q: Término científico.",
+      "respuesta": "qciencia"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Lugar geográfico o accidente natural.",
+      "respuesta": "qlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra Q: Evento o personaje histórico.",
+      "respuesta": "qhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Elemento de la cultura argentina.",
+      "respuesta": "qargentino"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Lugar geográfico o accidente natural.",
+      "respuesta": "qlugar"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Evento o personaje histórico.",
+      "respuesta": "qhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Evento o personaje histórico.",
+      "respuesta": "qhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Término científico.",
+      "respuesta": "qciencia"
+    },
+    {
+      "pregunta": "Contiene la letra Q: Fenómeno cultural o artístico global.",
+      "respuesta": "qglobal"
+    },
+    {
+      "pregunta": "Contiene la letra Q: Término o disciplina deportiva.",
+      "respuesta": "qdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra Q: Plato o ingrediente típico.",
+      "respuesta": "qcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra Q: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "qhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Término o disciplina deportiva.",
+      "respuesta": "qdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Obra o autor literario.",
+      "respuesta": "qlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra Q: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "qciencia"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Obra o autor literario.",
+      "respuesta": "qlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra Q: Fenómeno cultural o artístico global.",
+      "respuesta": "qglobal"
+    },
+    {
+      "pregunta": "Contiene la letra Q: Corriente o elemento artístico.",
+      "respuesta": "qarte"
+    },
+    {
+      "pregunta": "Empieza con la letra Q: Evento o personaje histórico.",
+      "respuesta": "qhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra Q: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "qdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra Q: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "qhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra Q: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "qarte"
+    },
+    {
+      "pregunta": "Empieza con la letra Q: Término científico.",
+      "respuesta": "qciencia"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Evento o personaje histórico.",
+      "respuesta": "qhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "qarte"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Corriente o elemento artístico.",
+      "respuesta": "qarte"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "qdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra Q: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "qlugar"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Término científico.",
+      "respuesta": "qciencia"
+    },
+    {
+      "pregunta": "Contiene la letra Q: Lugar geográfico o accidente natural.",
+      "respuesta": "qlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra Q: Elemento de la cultura argentina, pero de manera compleja o poco común.",
+      "respuesta": "qargentino"
+    },
+    {
+      "pregunta": "Contiene la letra Q: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "qglobal"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Plato o ingrediente típico.",
+      "respuesta": "qcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra Q: Elemento de la cultura argentina.",
+      "respuesta": "qargentino"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Evento o personaje histórico.",
+      "respuesta": "qhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra Q: Elemento de la cultura chilena, pero de manera compleja o poco común.",
+      "respuesta": "qchileno"
+    },
+    {
+      "pregunta": "Termina con la letra Q: Concepto ampliamente conocido relacionado con Q, pero de manera compleja o poco común.",
+      "respuesta": "qejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra Q: Elemento de la cultura chilena.",
+      "respuesta": "qchileno"
+    },
+    {
+      "pregunta": "Contiene la letra Q: Concepto ampliamente conocido relacionado con Q, pero de manera compleja o poco común.",
+      "respuesta": "qejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra Q: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "qciencia"
+    },
+    {
+      "pregunta": "Contiene la letra Q: Término o disciplina deportiva.",
+      "respuesta": "qdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra Q: Obra o autor literario.",
+      "respuesta": "qlibro"
+    }
+  ],
+  "R": [
+    {
+      "pregunta": "Termina con la letra R: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "rciencia"
+    },
+    {
+      "pregunta": "Termina con la letra R: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "rlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra R: Elemento de la cultura argentina.",
+      "respuesta": "rargentino"
+    },
+    {
+      "pregunta": "Termina con la letra R: Obra o autor literario.",
+      "respuesta": "rlibro"
+    },
+    {
+      "pregunta": "Contiene la letra R: Concepto ampliamente conocido relacionado con R.",
+      "respuesta": "rejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra R: Corriente o elemento artístico.",
+      "respuesta": "rarte"
+    },
+    {
+      "pregunta": "Termina con la letra R: Término o disciplina deportiva.",
+      "respuesta": "rdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra R: Elemento de la cultura argentina.",
+      "respuesta": "rargentino"
+    },
+    {
+      "pregunta": "Contiene la letra R: Evento o personaje histórico.",
+      "respuesta": "rhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra R: Plato o ingrediente típico.",
+      "respuesta": "rcomida"
+    },
+    {
+      "pregunta": "Termina con la letra R: Término o disciplina deportiva.",
+      "respuesta": "rdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra R: Término o disciplina deportiva.",
+      "respuesta": "rdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra R: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "rcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra R: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "rlibro"
+    },
+    {
+      "pregunta": "Contiene la letra R: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "rhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra R: Lugar geográfico o accidente natural.",
+      "respuesta": "rlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra R: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "rhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra R: Concepto ampliamente conocido relacionado con R.",
+      "respuesta": "rejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra R: Elemento de la cultura argentina.",
+      "respuesta": "rargentino"
+    },
+    {
+      "pregunta": "Termina con la letra R: Corriente o elemento artístico.",
+      "respuesta": "rarte"
+    },
+    {
+      "pregunta": "Termina con la letra R: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "rlugar"
+    },
+    {
+      "pregunta": "Termina con la letra R: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "rglobal"
+    },
+    {
+      "pregunta": "Contiene la letra R: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "rhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra R: Corriente o elemento artístico.",
+      "respuesta": "rarte"
+    },
+    {
+      "pregunta": "Termina con la letra R: Corriente o elemento artístico.",
+      "respuesta": "rarte"
+    },
+    {
+      "pregunta": "Contiene la letra R: Plato o ingrediente típico.",
+      "respuesta": "rcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra R: Término o disciplina deportiva.",
+      "respuesta": "rdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra R: Concepto ampliamente conocido relacionado con R.",
+      "respuesta": "rejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra R: Plato o ingrediente típico.",
+      "respuesta": "rcomida"
+    },
+    {
+      "pregunta": "Termina con la letra R: Corriente o elemento artístico.",
+      "respuesta": "rarte"
+    },
+    {
+      "pregunta": "Contiene la letra R: Lugar geográfico o accidente natural.",
+      "respuesta": "rlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra R: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "rcomida"
+    },
+    {
+      "pregunta": "Termina con la letra R: Lugar geográfico o accidente natural.",
+      "respuesta": "rlugar"
+    },
+    {
+      "pregunta": "Contiene la letra R: Término o disciplina deportiva.",
+      "respuesta": "rdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra R: Concepto ampliamente conocido relacionado con R.",
+      "respuesta": "rejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra R: Término o disciplina deportiva.",
+      "respuesta": "rdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra R: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "rlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra R: Concepto ampliamente conocido relacionado con R.",
+      "respuesta": "rejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra R: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "rarte"
+    },
+    {
+      "pregunta": "Termina con la letra R: Lugar geográfico o accidente natural.",
+      "respuesta": "rlugar"
+    },
+    {
+      "pregunta": "Contiene la letra R: Corriente o elemento artístico.",
+      "respuesta": "rarte"
+    },
+    {
+      "pregunta": "Contiene la letra R: Lugar geográfico o accidente natural.",
+      "respuesta": "rlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra R: Elemento de la cultura chilena.",
+      "respuesta": "rchileno"
+    },
+    {
+      "pregunta": "Termina con la letra R: Lugar geográfico o accidente natural.",
+      "respuesta": "rlugar"
+    },
+    {
+      "pregunta": "Termina con la letra R: Concepto ampliamente conocido relacionado con R, pero de manera compleja o poco común.",
+      "respuesta": "rejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra R: Evento o personaje histórico.",
+      "respuesta": "rhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra R: Concepto ampliamente conocido relacionado con R.",
+      "respuesta": "rejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra R: Evento o personaje histórico.",
+      "respuesta": "rhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra R: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "rhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra R: Lugar geográfico o accidente natural.",
+      "respuesta": "rlugar"
+    }
+  ],
+  "S": [
+    {
+      "pregunta": "Contiene la letra S: Concepto ampliamente conocido relacionado con S, pero de manera compleja o poco común.",
+      "respuesta": "sejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra S: Lugar geográfico o accidente natural.",
+      "respuesta": "slugar"
+    },
+    {
+      "pregunta": "Termina con la letra S: Obra o autor literario.",
+      "respuesta": "slibro"
+    },
+    {
+      "pregunta": "Contiene la letra S: Concepto ampliamente conocido relacionado con S, pero de manera compleja o poco común.",
+      "respuesta": "sejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra S: Concepto ampliamente conocido relacionado con S, pero de manera compleja o poco común.",
+      "respuesta": "sejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra S: Fenómeno cultural o artístico global.",
+      "respuesta": "sglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra S: Término científico.",
+      "respuesta": "sciencia"
+    },
+    {
+      "pregunta": "Termina con la letra S: Corriente o elemento artístico.",
+      "respuesta": "sarte"
+    },
+    {
+      "pregunta": "Empieza con la letra S: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "slugar"
+    },
+    {
+      "pregunta": "Contiene la letra S: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "sarte"
+    },
+    {
+      "pregunta": "Termina con la letra S: Término o disciplina deportiva.",
+      "respuesta": "sdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra S: Concepto ampliamente conocido relacionado con S.",
+      "respuesta": "sejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra S: Plato o ingrediente típico.",
+      "respuesta": "scomida"
+    },
+    {
+      "pregunta": "Contiene la letra S: Lugar geográfico o accidente natural.",
+      "respuesta": "slugar"
+    },
+    {
+      "pregunta": "Empieza con la letra S: Plato o ingrediente típico.",
+      "respuesta": "scomida"
+    },
+    {
+      "pregunta": "Contiene la letra S: Evento o personaje histórico.",
+      "respuesta": "shistoria"
+    },
+    {
+      "pregunta": "Contiene la letra S: Concepto ampliamente conocido relacionado con S.",
+      "respuesta": "sejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra S: Evento o personaje histórico.",
+      "respuesta": "shistoria"
+    },
+    {
+      "pregunta": "Termina con la letra S: Plato o ingrediente típico.",
+      "respuesta": "scomida"
+    },
+    {
+      "pregunta": "Termina con la letra S: Plato o ingrediente típico.",
+      "respuesta": "scomida"
+    },
+    {
+      "pregunta": "Contiene la letra S: Término o disciplina deportiva.",
+      "respuesta": "sdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra S: Término científico.",
+      "respuesta": "sciencia"
+    },
+    {
+      "pregunta": "Contiene la letra S: Corriente o elemento artístico.",
+      "respuesta": "sarte"
+    },
+    {
+      "pregunta": "Contiene la letra S: Término científico.",
+      "respuesta": "sciencia"
+    },
+    {
+      "pregunta": "Contiene la letra S: Lugar geográfico o accidente natural.",
+      "respuesta": "slugar"
+    },
+    {
+      "pregunta": "Empieza con la letra S: Obra o autor literario.",
+      "respuesta": "slibro"
+    },
+    {
+      "pregunta": "Empieza con la letra S: Plato o ingrediente típico.",
+      "respuesta": "scomida"
+    },
+    {
+      "pregunta": "Contiene la letra S: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "sarte"
+    },
+    {
+      "pregunta": "Empieza con la letra S: Fenómeno cultural o artístico global.",
+      "respuesta": "sglobal"
+    },
+    {
+      "pregunta": "Contiene la letra S: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "slibro"
+    },
+    {
+      "pregunta": "Termina con la letra S: Lugar geográfico o accidente natural.",
+      "respuesta": "slugar"
+    },
+    {
+      "pregunta": "Empieza con la letra S: Corriente o elemento artístico.",
+      "respuesta": "sarte"
+    },
+    {
+      "pregunta": "Contiene la letra S: Lugar geográfico o accidente natural.",
+      "respuesta": "slugar"
+    },
+    {
+      "pregunta": "Empieza con la letra S: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "sglobal"
+    },
+    {
+      "pregunta": "Contiene la letra S: Concepto ampliamente conocido relacionado con S.",
+      "respuesta": "sejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra S: Plato o ingrediente típico.",
+      "respuesta": "scomida"
+    },
+    {
+      "pregunta": "Empieza con la letra S: Evento o personaje histórico.",
+      "respuesta": "shistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra S: Concepto ampliamente conocido relacionado con S.",
+      "respuesta": "sejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra S: Evento o personaje histórico.",
+      "respuesta": "shistoria"
+    },
+    {
+      "pregunta": "Termina con la letra S: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "shistoria"
+    },
+    {
+      "pregunta": "Contiene la letra S: Concepto ampliamente conocido relacionado con S, pero de manera compleja o poco común.",
+      "respuesta": "sejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra S: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "sdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra S: Término científico.",
+      "respuesta": "sciencia"
+    },
+    {
+      "pregunta": "Contiene la letra S: Lugar geográfico o accidente natural.",
+      "respuesta": "slugar"
+    },
+    {
+      "pregunta": "Termina con la letra S: Elemento de la cultura argentina.",
+      "respuesta": "sargentino"
+    },
+    {
+      "pregunta": "Empieza con la letra S: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "sciencia"
+    },
+    {
+      "pregunta": "Termina con la letra S: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "sciencia"
+    },
+    {
+      "pregunta": "Contiene la letra S: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "slugar"
+    },
+    {
+      "pregunta": "Contiene la letra S: Evento o personaje histórico.",
+      "respuesta": "shistoria"
+    },
+    {
+      "pregunta": "Termina con la letra S: Lugar geográfico o accidente natural.",
+      "respuesta": "slugar"
+    }
+  ],
+  "T": [
+    {
+      "pregunta": "Contiene la letra T: Plato o ingrediente típico.",
+      "respuesta": "tcomida"
+    },
+    {
+      "pregunta": "Termina con la letra T: Obra o autor literario.",
+      "respuesta": "tlibro"
+    },
+    {
+      "pregunta": "Termina con la letra T: Elemento de la cultura argentina.",
+      "respuesta": "targentino"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Fenómeno cultural o artístico global.",
+      "respuesta": "tglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "thistoria"
+    },
+    {
+      "pregunta": "Contiene la letra T: Evento o personaje histórico.",
+      "respuesta": "thistoria"
+    },
+    {
+      "pregunta": "Termina con la letra T: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "tarte"
+    },
+    {
+      "pregunta": "Termina con la letra T: Evento o personaje histórico.",
+      "respuesta": "thistoria"
+    },
+    {
+      "pregunta": "Contiene la letra T: Lugar geográfico o accidente natural.",
+      "respuesta": "tlugar"
+    },
+    {
+      "pregunta": "Contiene la letra T: Corriente o elemento artístico.",
+      "respuesta": "tarte"
+    },
+    {
+      "pregunta": "Contiene la letra T: Término o disciplina deportiva.",
+      "respuesta": "tdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Concepto ampliamente conocido relacionado con T.",
+      "respuesta": "tejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra T: Evento o personaje histórico.",
+      "respuesta": "thistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Corriente o elemento artístico.",
+      "respuesta": "tarte"
+    },
+    {
+      "pregunta": "Contiene la letra T: Evento o personaje histórico.",
+      "respuesta": "thistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Concepto ampliamente conocido relacionado con T, pero de manera compleja o poco común.",
+      "respuesta": "tejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra T: Término científico.",
+      "respuesta": "tciencia"
+    },
+    {
+      "pregunta": "Contiene la letra T: Obra o autor literario.",
+      "respuesta": "tlibro"
+    },
+    {
+      "pregunta": "Contiene la letra T: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "thistoria"
+    },
+    {
+      "pregunta": "Termina con la letra T: Concepto ampliamente conocido relacionado con T, pero de manera compleja o poco común.",
+      "respuesta": "tejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra T: Término científico.",
+      "respuesta": "tciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "tglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Concepto ampliamente conocido relacionado con T.",
+      "respuesta": "tejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra T: Lugar geográfico o accidente natural.",
+      "respuesta": "tlugar"
+    },
+    {
+      "pregunta": "Termina con la letra T: Fenómeno cultural o artístico global.",
+      "respuesta": "tglobal"
+    },
+    {
+      "pregunta": "Contiene la letra T: Obra o autor literario.",
+      "respuesta": "tlibro"
+    },
+    {
+      "pregunta": "Termina con la letra T: Evento o personaje histórico.",
+      "respuesta": "thistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Obra o autor literario.",
+      "respuesta": "tlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Lugar geográfico o accidente natural.",
+      "respuesta": "tlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Corriente o elemento artístico.",
+      "respuesta": "tarte"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Plato o ingrediente típico.",
+      "respuesta": "tcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Fenómeno cultural o artístico global.",
+      "respuesta": "tglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Término científico.",
+      "respuesta": "tciencia"
+    },
+    {
+      "pregunta": "Termina con la letra T: Elemento de la cultura argentina, pero de manera compleja o poco común.",
+      "respuesta": "targentino"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Concepto ampliamente conocido relacionado con T, pero de manera compleja o poco común.",
+      "respuesta": "tejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra T: Término o disciplina deportiva.",
+      "respuesta": "tdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Concepto ampliamente conocido relacionado con T.",
+      "respuesta": "tejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "thistoria"
+    },
+    {
+      "pregunta": "Termina con la letra T: Fenómeno cultural o artístico global.",
+      "respuesta": "tglobal"
+    },
+    {
+      "pregunta": "Termina con la letra T: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "tlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Elemento de la cultura argentina, pero de manera compleja o poco común.",
+      "respuesta": "targentino"
+    },
+    {
+      "pregunta": "Termina con la letra T: Lugar geográfico o accidente natural.",
+      "respuesta": "tlugar"
+    },
+    {
+      "pregunta": "Contiene la letra T: Concepto ampliamente conocido relacionado con T.",
+      "respuesta": "tejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Corriente o elemento artístico.",
+      "respuesta": "tarte"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Evento o personaje histórico.",
+      "respuesta": "thistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Fenómeno cultural o artístico global.",
+      "respuesta": "tglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Elemento de la cultura chilena.",
+      "respuesta": "tchileno"
+    },
+    {
+      "pregunta": "Contiene la letra T: Obra o autor literario.",
+      "respuesta": "tlibro"
+    },
+    {
+      "pregunta": "Termina con la letra T: Término científico.",
+      "respuesta": "tciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra T: Fenómeno cultural o artístico global.",
+      "respuesta": "tglobal"
+    }
+  ],
+  "U": [
+    {
+      "pregunta": "Contiene la letra U: Obra o autor literario.",
+      "respuesta": "ulibro"
+    },
+    {
+      "pregunta": "Contiene la letra U: Evento o personaje histórico.",
+      "respuesta": "uhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra U: Término científico.",
+      "respuesta": "uciencia"
+    },
+    {
+      "pregunta": "Contiene la letra U: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "ulugar"
+    },
+    {
+      "pregunta": "Termina con la letra U: Lugar geográfico o accidente natural.",
+      "respuesta": "ulugar"
+    },
+    {
+      "pregunta": "Termina con la letra U: Corriente o elemento artístico.",
+      "respuesta": "uarte"
+    },
+    {
+      "pregunta": "Empieza con la letra U: Concepto ampliamente conocido relacionado con U, pero de manera compleja o poco común.",
+      "respuesta": "uejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra U: Fenómeno cultural o artístico global.",
+      "respuesta": "uglobal"
+    },
+    {
+      "pregunta": "Contiene la letra U: Término científico.",
+      "respuesta": "uciencia"
+    },
+    {
+      "pregunta": "Termina con la letra U: Fenómeno cultural o artístico global.",
+      "respuesta": "uglobal"
+    },
+    {
+      "pregunta": "Contiene la letra U: Fenómeno cultural o artístico global.",
+      "respuesta": "uglobal"
+    },
+    {
+      "pregunta": "Contiene la letra U: Concepto ampliamente conocido relacionado con U.",
+      "respuesta": "uejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra U: Lugar geográfico o accidente natural.",
+      "respuesta": "ulugar"
+    },
+    {
+      "pregunta": "Contiene la letra U: Obra o autor literario.",
+      "respuesta": "ulibro"
+    },
+    {
+      "pregunta": "Termina con la letra U: Fenómeno cultural o artístico global.",
+      "respuesta": "uglobal"
+    },
+    {
+      "pregunta": "Contiene la letra U: Término o disciplina deportiva.",
+      "respuesta": "udeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra U: Obra o autor literario.",
+      "respuesta": "ulibro"
+    },
+    {
+      "pregunta": "Empieza con la letra U: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "uhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra U: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "uarte"
+    },
+    {
+      "pregunta": "Termina con la letra U: Lugar geográfico o accidente natural.",
+      "respuesta": "ulugar"
+    },
+    {
+      "pregunta": "Termina con la letra U: Evento o personaje histórico.",
+      "respuesta": "uhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra U: Elemento de la cultura chilena, pero de manera compleja o poco común.",
+      "respuesta": "uchileno"
+    },
+    {
+      "pregunta": "Empieza con la letra U: Concepto ampliamente conocido relacionado con U.",
+      "respuesta": "uejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra U: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "uglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra U: Plato o ingrediente típico.",
+      "respuesta": "ucomida"
+    },
+    {
+      "pregunta": "Termina con la letra U: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "udeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra U: Plato o ingrediente típico.",
+      "respuesta": "ucomida"
+    },
+    {
+      "pregunta": "Contiene la letra U: Concepto ampliamente conocido relacionado con U.",
+      "respuesta": "uejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra U: Corriente o elemento artístico.",
+      "respuesta": "uarte"
+    },
+    {
+      "pregunta": "Termina con la letra U: Plato o ingrediente típico.",
+      "respuesta": "ucomida"
+    },
+    {
+      "pregunta": "Termina con la letra U: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "uhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra U: Evento o personaje histórico.",
+      "respuesta": "uhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra U: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "uarte"
+    },
+    {
+      "pregunta": "Empieza con la letra U: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "uciencia"
+    },
+    {
+      "pregunta": "Contiene la letra U: Plato o ingrediente típico.",
+      "respuesta": "ucomida"
+    },
+    {
+      "pregunta": "Empieza con la letra U: Concepto ampliamente conocido relacionado con U, pero de manera compleja o poco común.",
+      "respuesta": "uejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra U: Plato o ingrediente típico.",
+      "respuesta": "ucomida"
+    },
+    {
+      "pregunta": "Contiene la letra U: Obra o autor literario.",
+      "respuesta": "ulibro"
+    },
+    {
+      "pregunta": "Termina con la letra U: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "ucomida"
+    },
+    {
+      "pregunta": "Contiene la letra U: Término o disciplina deportiva.",
+      "respuesta": "udeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra U: Plato o ingrediente típico.",
+      "respuesta": "ucomida"
+    },
+    {
+      "pregunta": "Contiene la letra U: Plato o ingrediente típico.",
+      "respuesta": "ucomida"
+    },
+    {
+      "pregunta": "Contiene la letra U: Concepto ampliamente conocido relacionado con U.",
+      "respuesta": "uejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra U: Elemento de la cultura chilena.",
+      "respuesta": "uchileno"
+    },
+    {
+      "pregunta": "Empieza con la letra U: Corriente o elemento artístico.",
+      "respuesta": "uarte"
+    },
+    {
+      "pregunta": "Termina con la letra U: Corriente o elemento artístico.",
+      "respuesta": "uarte"
+    },
+    {
+      "pregunta": "Empieza con la letra U: Corriente o elemento artístico.",
+      "respuesta": "uarte"
+    },
+    {
+      "pregunta": "Contiene la letra U: Plato o ingrediente típico.",
+      "respuesta": "ucomida"
+    },
+    {
+      "pregunta": "Termina con la letra U: Concepto ampliamente conocido relacionado con U, pero de manera compleja o poco común.",
+      "respuesta": "uejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra U: Fenómeno cultural o artístico global.",
+      "respuesta": "uglobal"
+    }
+  ],
+  "V": [
+    {
+      "pregunta": "Contiene la letra V: Concepto ampliamente conocido relacionado con V.",
+      "respuesta": "vejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra V: Término o disciplina deportiva.",
+      "respuesta": "vdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra V: Evento o personaje histórico.",
+      "respuesta": "vhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra V: Plato o ingrediente típico.",
+      "respuesta": "vcomida"
+    },
+    {
+      "pregunta": "Contiene la letra V: Evento o personaje histórico.",
+      "respuesta": "vhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra V: Elemento de la cultura argentina.",
+      "respuesta": "vargentino"
+    },
+    {
+      "pregunta": "Empieza con la letra V: Concepto ampliamente conocido relacionado con V.",
+      "respuesta": "vejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra V: Fenómeno cultural o artístico global.",
+      "respuesta": "vglobal"
+    },
+    {
+      "pregunta": "Termina con la letra V: Fenómeno cultural o artístico global.",
+      "respuesta": "vglobal"
+    },
+    {
+      "pregunta": "Contiene la letra V: Concepto ampliamente conocido relacionado con V, pero de manera compleja o poco común.",
+      "respuesta": "vejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra V: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "vdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra V: Término o disciplina deportiva.",
+      "respuesta": "vdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra V: Corriente o elemento artístico.",
+      "respuesta": "varte"
+    },
+    {
+      "pregunta": "Contiene la letra V: Obra o autor literario.",
+      "respuesta": "vlibro"
+    },
+    {
+      "pregunta": "Termina con la letra V: Concepto ampliamente conocido relacionado con V.",
+      "respuesta": "vejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra V: Elemento de la cultura chilena.",
+      "respuesta": "vchileno"
+    },
+    {
+      "pregunta": "Termina con la letra V: Término o disciplina deportiva.",
+      "respuesta": "vdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra V: Lugar geográfico o accidente natural.",
+      "respuesta": "vlugar"
+    },
+    {
+      "pregunta": "Termina con la letra V: Obra o autor literario.",
+      "respuesta": "vlibro"
+    },
+    {
+      "pregunta": "Termina con la letra V: Concepto ampliamente conocido relacionado con V.",
+      "respuesta": "vejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra V: Concepto ampliamente conocido relacionado con V, pero de manera compleja o poco común.",
+      "respuesta": "vejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra V: Corriente o elemento artístico.",
+      "respuesta": "varte"
+    },
+    {
+      "pregunta": "Empieza con la letra V: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "vhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra V: Término científico.",
+      "respuesta": "vciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra V: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "varte"
+    },
+    {
+      "pregunta": "Contiene la letra V: Término científico.",
+      "respuesta": "vciencia"
+    },
+    {
+      "pregunta": "Contiene la letra V: Fenómeno cultural o artístico global.",
+      "respuesta": "vglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra V: Evento o personaje histórico.",
+      "respuesta": "vhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra V: Concepto ampliamente conocido relacionado con V.",
+      "respuesta": "vejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra V: Término o disciplina deportiva.",
+      "respuesta": "vdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra V: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "vlibro"
+    },
+    {
+      "pregunta": "Termina con la letra V: Corriente o elemento artístico.",
+      "respuesta": "varte"
+    },
+    {
+      "pregunta": "Contiene la letra V: Plato o ingrediente típico.",
+      "respuesta": "vcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra V: Evento o personaje histórico.",
+      "respuesta": "vhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra V: Fenómeno cultural o artístico global.",
+      "respuesta": "vglobal"
+    },
+    {
+      "pregunta": "Termina con la letra V: Plato o ingrediente típico.",
+      "respuesta": "vcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra V: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "vglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra V: Concepto ampliamente conocido relacionado con V.",
+      "respuesta": "vejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra V: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "vglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra V: Término científico.",
+      "respuesta": "vciencia"
+    },
+    {
+      "pregunta": "Contiene la letra V: Evento o personaje histórico.",
+      "respuesta": "vhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra V: Fenómeno cultural o artístico global.",
+      "respuesta": "vglobal"
+    },
+    {
+      "pregunta": "Termina con la letra V: Elemento de la cultura chilena.",
+      "respuesta": "vchileno"
+    },
+    {
+      "pregunta": "Termina con la letra V: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "vglobal"
+    },
+    {
+      "pregunta": "Contiene la letra V: Lugar geográfico o accidente natural.",
+      "respuesta": "vlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra V: Lugar geográfico o accidente natural.",
+      "respuesta": "vlugar"
+    },
+    {
+      "pregunta": "Contiene la letra V: Plato o ingrediente típico.",
+      "respuesta": "vcomida"
+    },
+    {
+      "pregunta": "Contiene la letra V: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "vhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra V: Término científico.",
+      "respuesta": "vciencia"
+    },
+    {
+      "pregunta": "Contiene la letra V: Elemento de la cultura chilena.",
+      "respuesta": "vchileno"
+    }
+  ],
+  "W": [
+    {
+      "pregunta": "Termina con la letra W: Término o disciplina deportiva.",
+      "respuesta": "wdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra W: Término científico.",
+      "respuesta": "wciencia"
+    },
+    {
+      "pregunta": "Contiene la letra W: Fenómeno cultural o artístico global.",
+      "respuesta": "wglobal"
+    },
+    {
+      "pregunta": "Contiene la letra W: Concepto ampliamente conocido relacionado con W.",
+      "respuesta": "wejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra W: Concepto ampliamente conocido relacionado con W.",
+      "respuesta": "wejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra W: Elemento de la cultura chilena.",
+      "respuesta": "wchileno"
+    },
+    {
+      "pregunta": "Termina con la letra W: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "whistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra W: Lugar geográfico o accidente natural.",
+      "respuesta": "wlugar"
+    },
+    {
+      "pregunta": "Contiene la letra W: Concepto ampliamente conocido relacionado con W.",
+      "respuesta": "wejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra W: Elemento de la cultura argentina.",
+      "respuesta": "wargentino"
+    },
+    {
+      "pregunta": "Empieza con la letra W: Concepto ampliamente conocido relacionado con W, pero de manera compleja o poco común.",
+      "respuesta": "wejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra W: Obra o autor literario.",
+      "respuesta": "wlibro"
+    },
+    {
+      "pregunta": "Contiene la letra W: Término o disciplina deportiva.",
+      "respuesta": "wdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra W: Concepto ampliamente conocido relacionado con W.",
+      "respuesta": "wejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra W: Corriente o elemento artístico.",
+      "respuesta": "warte"
+    },
+    {
+      "pregunta": "Contiene la letra W: Evento o personaje histórico.",
+      "respuesta": "whistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra W: Corriente o elemento artístico.",
+      "respuesta": "warte"
+    },
+    {
+      "pregunta": "Contiene la letra W: Fenómeno cultural o artístico global.",
+      "respuesta": "wglobal"
+    },
+    {
+      "pregunta": "Contiene la letra W: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "wcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra W: Lugar geográfico o accidente natural.",
+      "respuesta": "wlugar"
+    },
+    {
+      "pregunta": "Termina con la letra W: Evento o personaje histórico.",
+      "respuesta": "whistoria"
+    },
+    {
+      "pregunta": "Termina con la letra W: Evento o personaje histórico.",
+      "respuesta": "whistoria"
+    },
+    {
+      "pregunta": "Termina con la letra W: Lugar geográfico o accidente natural.",
+      "respuesta": "wlugar"
+    },
+    {
+      "pregunta": "Contiene la letra W: Plato o ingrediente típico.",
+      "respuesta": "wcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra W: Fenómeno cultural o artístico global.",
+      "respuesta": "wglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra W: Obra o autor literario.",
+      "respuesta": "wlibro"
+    },
+    {
+      "pregunta": "Termina con la letra W: Obra o autor literario.",
+      "respuesta": "wlibro"
+    },
+    {
+      "pregunta": "Contiene la letra W: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "wdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra W: Concepto ampliamente conocido relacionado con W, pero de manera compleja o poco común.",
+      "respuesta": "wejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra W: Concepto ampliamente conocido relacionado con W.",
+      "respuesta": "wejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra W: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "wcomida"
+    },
+    {
+      "pregunta": "Termina con la letra W: Evento o personaje histórico.",
+      "respuesta": "whistoria"
+    },
+    {
+      "pregunta": "Contiene la letra W: Fenómeno cultural o artístico global.",
+      "respuesta": "wglobal"
+    },
+    {
+      "pregunta": "Contiene la letra W: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "warte"
+    },
+    {
+      "pregunta": "Contiene la letra W: Concepto ampliamente conocido relacionado con W.",
+      "respuesta": "wejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra W: Corriente o elemento artístico.",
+      "respuesta": "warte"
+    },
+    {
+      "pregunta": "Empieza con la letra W: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "whistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra W: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "wglobal"
+    },
+    {
+      "pregunta": "Termina con la letra W: Concepto ampliamente conocido relacionado con W, pero de manera compleja o poco común.",
+      "respuesta": "wejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra W: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "wciencia"
+    },
+    {
+      "pregunta": "Contiene la letra W: Plato o ingrediente típico.",
+      "respuesta": "wcomida"
+    },
+    {
+      "pregunta": "Termina con la letra W: Evento o personaje histórico.",
+      "respuesta": "whistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra W: Lugar geográfico o accidente natural.",
+      "respuesta": "wlugar"
+    },
+    {
+      "pregunta": "Contiene la letra W: Término o disciplina deportiva.",
+      "respuesta": "wdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra W: Término o disciplina deportiva.",
+      "respuesta": "wdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra W: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "warte"
+    },
+    {
+      "pregunta": "Empieza con la letra W: Elemento de la cultura argentina.",
+      "respuesta": "wargentino"
+    },
+    {
+      "pregunta": "Contiene la letra W: Evento o personaje histórico.",
+      "respuesta": "whistoria"
+    },
+    {
+      "pregunta": "Termina con la letra W: Elemento de la cultura chilena.",
+      "respuesta": "wchileno"
+    },
+    {
+      "pregunta": "Empieza con la letra W: Elemento de la cultura argentina.",
+      "respuesta": "wargentino"
+    }
+  ],
+  "X": [
+    {
+      "pregunta": "Contiene la letra X: Elemento de la cultura chilena.",
+      "respuesta": "xchileno"
+    },
+    {
+      "pregunta": "Termina con la letra X: Concepto ampliamente conocido relacionado con X.",
+      "respuesta": "xejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra X: Término científico.",
+      "respuesta": "xciencia"
+    },
+    {
+      "pregunta": "Contiene la letra X: Término o disciplina deportiva.",
+      "respuesta": "xdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra X: Plato o ingrediente típico.",
+      "respuesta": "xcomida"
+    },
+    {
+      "pregunta": "Contiene la letra X: Lugar geográfico o accidente natural.",
+      "respuesta": "xlugar"
+    },
+    {
+      "pregunta": "Termina con la letra X: Obra o autor literario.",
+      "respuesta": "xlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra X: Corriente o elemento artístico.",
+      "respuesta": "xarte"
+    },
+    {
+      "pregunta": "Contiene la letra X: Evento o personaje histórico.",
+      "respuesta": "xhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra X: Elemento de la cultura argentina.",
+      "respuesta": "xargentino"
+    },
+    {
+      "pregunta": "Contiene la letra X: Elemento de la cultura argentina.",
+      "respuesta": "xargentino"
+    },
+    {
+      "pregunta": "Contiene la letra X: Lugar geográfico o accidente natural, pero de manera compleja o poco común.",
+      "respuesta": "xlugar"
+    },
+    {
+      "pregunta": "Termina con la letra X: Término o disciplina deportiva.",
+      "respuesta": "xdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra X: Plato o ingrediente típico.",
+      "respuesta": "xcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra X: Elemento de la cultura argentina, pero de manera compleja o poco común.",
+      "respuesta": "xargentino"
+    },
+    {
+      "pregunta": "Termina con la letra X: Término científico.",
+      "respuesta": "xciencia"
+    },
+    {
+      "pregunta": "Contiene la letra X: Corriente o elemento artístico.",
+      "respuesta": "xarte"
+    },
+    {
+      "pregunta": "Termina con la letra X: Elemento de la cultura chilena.",
+      "respuesta": "xchileno"
+    },
+    {
+      "pregunta": "Termina con la letra X: Fenómeno cultural o artístico global.",
+      "respuesta": "xglobal"
+    },
+    {
+      "pregunta": "Termina con la letra X: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "xhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra X: Evento o personaje histórico.",
+      "respuesta": "xhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra X: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "xglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra X: Fenómeno cultural o artístico global.",
+      "respuesta": "xglobal"
+    },
+    {
+      "pregunta": "Contiene la letra X: Obra o autor literario.",
+      "respuesta": "xlibro"
+    },
+    {
+      "pregunta": "Termina con la letra X: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "xarte"
+    },
+    {
+      "pregunta": "Contiene la letra X: Evento o personaje histórico.",
+      "respuesta": "xhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra X: Término científico.",
+      "respuesta": "xciencia"
+    },
+    {
+      "pregunta": "Contiene la letra X: Corriente o elemento artístico, pero de manera compleja o poco común.",
+      "respuesta": "xarte"
+    },
+    {
+      "pregunta": "Contiene la letra X: Concepto ampliamente conocido relacionado con X.",
+      "respuesta": "xejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra X: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "xdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra X: Concepto ampliamente conocido relacionado con X, pero de manera compleja o poco común.",
+      "respuesta": "xejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra X: Concepto ampliamente conocido relacionado con X, pero de manera compleja o poco común.",
+      "respuesta": "xejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra X: Corriente o elemento artístico.",
+      "respuesta": "xarte"
+    },
+    {
+      "pregunta": "Contiene la letra X: Plato o ingrediente típico.",
+      "respuesta": "xcomida"
+    },
+    {
+      "pregunta": "Termina con la letra X: Lugar geográfico o accidente natural.",
+      "respuesta": "xlugar"
+    },
+    {
+      "pregunta": "Empieza con la letra X: Plato o ingrediente típico.",
+      "respuesta": "xcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra X: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "xciencia"
+    },
+    {
+      "pregunta": "Contiene la letra X: Lugar geográfico o accidente natural.",
+      "respuesta": "xlugar"
+    },
+    {
+      "pregunta": "Termina con la letra X: Obra o autor literario.",
+      "respuesta": "xlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra X: Corriente o elemento artístico.",
+      "respuesta": "xarte"
+    },
+    {
+      "pregunta": "Contiene la letra X: Término científico.",
+      "respuesta": "xciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra X: Corriente o elemento artístico.",
+      "respuesta": "xarte"
+    },
+    {
+      "pregunta": "Empieza con la letra X: Elemento de la cultura chilena, pero de manera compleja o poco común.",
+      "respuesta": "xchileno"
+    },
+    {
+      "pregunta": "Contiene la letra X: Concepto ampliamente conocido relacionado con X.",
+      "respuesta": "xejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra X: Concepto ampliamente conocido relacionado con X.",
+      "respuesta": "xejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra X: Término científico, pero de manera compleja o poco común.",
+      "respuesta": "xciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra X: Elemento de la cultura argentina.",
+      "respuesta": "xargentino"
+    },
+    {
+      "pregunta": "Termina con la letra X: Lugar geográfico o accidente natural.",
+      "respuesta": "xlugar"
+    },
+    {
+      "pregunta": "Termina con la letra X: Evento o personaje histórico.",
+      "respuesta": "xhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra X: Corriente o elemento artístico.",
+      "respuesta": "xarte"
+    }
+  ],
+  "Y": [
+    {
+      "pregunta": "Empieza con la letra Y: Fenómeno cultural o artístico global.",
+      "respuesta": "yglobal"
+    },
+    {
+      "pregunta": "Contiene la letra Y: Evento o personaje histórico.",
+      "respuesta": "yhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra Y: Concepto ampliamente conocido relacionado con Y.",
+      "respuesta": "yejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Concepto ampliamente conocido relacionado con Y, pero de manera compleja o poco común.",
+      "respuesta": "yejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "ylibro"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "ydeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra Y: Concepto ampliamente conocido relacionado con Y.",
+      "respuesta": "yejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Plato o ingrediente típico.",
+      "respuesta": "ycomida"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Lugar geográfico o accidente natural.",
+      "respuesta": "ylugar"
+    },
+    {
+      "pregunta": "Empieza con la letra Y: Evento o personaje histórico.",
+      "respuesta": "yhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Término científico.",
+      "respuesta": "yciencia"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Fenómeno cultural o artístico global.",
+      "respuesta": "yglobal"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Elemento de la cultura chilena, pero de manera compleja o poco común.",
+      "respuesta": "ychileno"
+    },
+    {
+      "pregunta": "Empieza con la letra Y: Fenómeno cultural o artístico global.",
+      "respuesta": "yglobal"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Término o disciplina deportiva.",
+      "respuesta": "ydeporte"
+    },
+    {
+      "pregunta": "Contiene la letra Y: Lugar geográfico o accidente natural.",
+      "respuesta": "ylugar"
+    },
+    {
+      "pregunta": "Contiene la letra Y: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "ycomida"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "ylibro"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Concepto ampliamente conocido relacionado con Y, pero de manera compleja o poco común.",
+      "respuesta": "yejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra Y: Elemento de la cultura argentina.",
+      "respuesta": "yargentino"
+    },
+    {
+      "pregunta": "Contiene la letra Y: Concepto ampliamente conocido relacionado con Y.",
+      "respuesta": "yejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "ylibro"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Evento o personaje histórico, pero de manera compleja o poco común.",
+      "respuesta": "yhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Elemento de la cultura argentina.",
+      "respuesta": "yargentino"
+    },
+    {
+      "pregunta": "Empieza con la letra Y: Elemento de la cultura chilena.",
+      "respuesta": "ychileno"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Término científico.",
+      "respuesta": "yciencia"
+    },
+    {
+      "pregunta": "Contiene la letra Y: Término científico.",
+      "respuesta": "yciencia"
+    },
+    {
+      "pregunta": "Empieza con la letra Y: Evento o personaje histórico.",
+      "respuesta": "yhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra Y: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "ycomida"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Elemento de la cultura chilena, pero de manera compleja o poco común.",
+      "respuesta": "ychileno"
+    },
+    {
+      "pregunta": "Contiene la letra Y: Término científico.",
+      "respuesta": "yciencia"
+    },
+    {
+      "pregunta": "Contiene la letra Y: Evento o personaje histórico.",
+      "respuesta": "yhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Plato o ingrediente típico.",
+      "respuesta": "ycomida"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Elemento de la cultura chilena, pero de manera compleja o poco común.",
+      "respuesta": "ychileno"
+    },
+    {
+      "pregunta": "Contiene la letra Y: Corriente o elemento artístico.",
+      "respuesta": "yarte"
+    },
+    {
+      "pregunta": "Contiene la letra Y: Evento o personaje histórico.",
+      "respuesta": "yhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra Y: Concepto ampliamente conocido relacionado con Y, pero de manera compleja o poco común.",
+      "respuesta": "yejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra Y: Lugar geográfico o accidente natural.",
+      "respuesta": "ylugar"
+    },
+    {
+      "pregunta": "Contiene la letra Y: Lugar geográfico o accidente natural.",
+      "respuesta": "ylugar"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Elemento de la cultura chilena, pero de manera compleja o poco común.",
+      "respuesta": "ychileno"
+    },
+    {
+      "pregunta": "Contiene la letra Y: Plato o ingrediente típico.",
+      "respuesta": "ycomida"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "yglobal"
+    },
+    {
+      "pregunta": "Contiene la letra Y: Evento o personaje histórico.",
+      "respuesta": "yhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra Y: Término científico.",
+      "respuesta": "yciencia"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Elemento de la cultura argentina.",
+      "respuesta": "yargentino"
+    },
+    {
+      "pregunta": "Contiene la letra Y: Elemento de la cultura argentina, pero de manera compleja o poco común.",
+      "respuesta": "yargentino"
+    },
+    {
+      "pregunta": "Termina con la letra Y: Elemento de la cultura chilena.",
+      "respuesta": "ychileno"
+    },
+    {
+      "pregunta": "Empieza con la letra Y: Plato o ingrediente típico.",
+      "respuesta": "ycomida"
+    },
+    {
+      "pregunta": "Contiene la letra Y: Lugar geográfico o accidente natural.",
+      "respuesta": "ylugar"
+    },
+    {
+      "pregunta": "Empieza con la letra Y: Fenómeno cultural o artístico global.",
+      "respuesta": "yglobal"
+    }
+  ],
+  "Z": [
+    {
+      "pregunta": "Termina con la letra Z: Concepto ampliamente conocido relacionado con Z, pero de manera compleja o poco común.",
+      "respuesta": "zejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Término o disciplina deportiva, pero de manera compleja o poco común.",
+      "respuesta": "zdeporte"
+    },
+    {
+      "pregunta": "Empieza con la letra Z: Concepto ampliamente conocido relacionado con Z.",
+      "respuesta": "zejemplo"
+    },
+    {
+      "pregunta": "Empieza con la letra Z: Plato o ingrediente típico.",
+      "respuesta": "zcomida"
+    },
+    {
+      "pregunta": "Termina con la letra Z: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "zcomida"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Término científico.",
+      "respuesta": "zciencia"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Concepto ampliamente conocido relacionado con Z, pero de manera compleja o poco común.",
+      "respuesta": "zejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Elemento de la cultura argentina.",
+      "respuesta": "zargentino"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "zlibro"
+    },
+    {
+      "pregunta": "Termina con la letra Z: Término científico.",
+      "respuesta": "zciencia"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Concepto ampliamente conocido relacionado con Z.",
+      "respuesta": "zejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra Z: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "zcomida"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Corriente o elemento artístico.",
+      "respuesta": "zarte"
+    },
+    {
+      "pregunta": "Termina con la letra Z: Término o disciplina deportiva.",
+      "respuesta": "zdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "zcomida"
+    },
+    {
+      "pregunta": "Termina con la letra Z: Evento o personaje histórico.",
+      "respuesta": "zhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra Z: Plato o ingrediente típico, pero de manera compleja o poco común.",
+      "respuesta": "zcomida"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Elemento de la cultura argentina.",
+      "respuesta": "zargentino"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Plato o ingrediente típico.",
+      "respuesta": "zcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra Z: Fenómeno cultural o artístico global.",
+      "respuesta": "zglobal"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Corriente o elemento artístico.",
+      "respuesta": "zarte"
+    },
+    {
+      "pregunta": "Termina con la letra Z: Lugar geográfico o accidente natural.",
+      "respuesta": "zlugar"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Elemento de la cultura argentina.",
+      "respuesta": "zargentino"
+    },
+    {
+      "pregunta": "Empieza con la letra Z: Evento o personaje histórico.",
+      "respuesta": "zhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra Z: Concepto ampliamente conocido relacionado con Z, pero de manera compleja o poco común.",
+      "respuesta": "zejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Plato o ingrediente típico.",
+      "respuesta": "zcomida"
+    },
+    {
+      "pregunta": "Empieza con la letra Z: Obra o autor literario.",
+      "respuesta": "zlibro"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Concepto ampliamente conocido relacionado con Z, pero de manera compleja o poco común.",
+      "respuesta": "zejemplo"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Evento o personaje histórico.",
+      "respuesta": "zhistoria"
+    },
+    {
+      "pregunta": "Empieza con la letra Z: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "zlibro"
+    },
+    {
+      "pregunta": "Termina con la letra Z: Fenómeno cultural o artístico global.",
+      "respuesta": "zglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra Z: Término o disciplina deportiva.",
+      "respuesta": "zdeporte"
+    },
+    {
+      "pregunta": "Termina con la letra Z: Obra o autor literario, pero de manera compleja o poco común.",
+      "respuesta": "zlibro"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Obra o autor literario.",
+      "respuesta": "zlibro"
+    },
+    {
+      "pregunta": "Empieza con la letra Z: Evento o personaje histórico.",
+      "respuesta": "zhistoria"
+    },
+    {
+      "pregunta": "Termina con la letra Z: Concepto ampliamente conocido relacionado con Z.",
+      "respuesta": "zejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra Z: Evento o personaje histórico.",
+      "respuesta": "zhistoria"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Término científico.",
+      "respuesta": "zciencia"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Fenómeno cultural o artístico global.",
+      "respuesta": "zglobal"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Fenómeno cultural o artístico global, pero de manera compleja o poco común.",
+      "respuesta": "zglobal"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Fenómeno cultural o artístico global.",
+      "respuesta": "zglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra Z: Fenómeno cultural o artístico global.",
+      "respuesta": "zglobal"
+    },
+    {
+      "pregunta": "Empieza con la letra Z: Lugar geográfico o accidente natural.",
+      "respuesta": "zlugar"
+    },
+    {
+      "pregunta": "Termina con la letra Z: Plato o ingrediente típico.",
+      "respuesta": "zcomida"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Término científico.",
+      "respuesta": "zciencia"
+    },
+    {
+      "pregunta": "Termina con la letra Z: Concepto ampliamente conocido relacionado con Z, pero de manera compleja o poco común.",
+      "respuesta": "zejemplo"
+    },
+    {
+      "pregunta": "Termina con la letra Z: Término o disciplina deportiva.",
+      "respuesta": "zdeporte"
+    },
+    {
+      "pregunta": "Contiene la letra Z: Término científico.",
+      "respuesta": "zciencia"
+    },
+    {
+      "pregunta": "Termina con la letra Z: Término científico.",
+      "respuesta": "zciencia"
+    },
+    {
+      "pregunta": "Termina con la letra Z: Obra o autor literario.",
+      "respuesta": "zlibro"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Pasapalabra - Web</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Pasapalabra - Web (Tk replica)</h1>
+    </header>
+
+    <section class="topbar">
+      <div class="player" id="player0">
+        <div class="name" id="p0_name">Jugador 1</div>
+        <div class="timer" id="p0_timer">150</div>
+        <div class="score" id="p0_score">A:0 E:0</div>
+      </div>
+      <div class="center-label" id="turn_label">Turno de ...</div>
+      <div class="player" id="player1">
+        <div class="name" id="p1_name">Jugador 2</div>
+        <div class="timer" id="p1_timer">150</div>
+        <div class="score" id="p1_score">A:0 E:0</div>
+      </div>
+    </section>
+
+    <main>
+      <div id="rosco-area">
+        <svg id="rosco" viewBox="0 0 600 600"></svg>
+        <div id="pregunta-centro" tabindex="0"></div>
+      </div>
+
+      <div id="controls">
+        <input id="answer_input" type="text" placeholder="Escribe la respuesta y presiona ENTER" autocomplete="off" />
+        <button id="btn_pasapalabra">Pasapalabra</button>
+        <button id="btn_start">Iniciar Partida</button>
+      </div>
+
+      <div id="result_panel" class="hidden">
+        <div id="result_text"></div>
+        <button id="btn_next_turn">Pasar Turno</button>
+      </div>
+
+    </main>
+
+    <footer>
+      <small>Basado en tu juego original (Tkinter) — réplica web</small>
+    </footer>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
